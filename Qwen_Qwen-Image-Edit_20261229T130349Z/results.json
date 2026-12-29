@@ -1,0 +1,539 @@
+{
+  "results": [
+    {
+      "id": "product_edit-00-e1",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 137.96664316696115,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.0,
+        "overall_similarity": 0.1747,
+        "local_change": 0.8504,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "c8641715e0f6db19",
+      "meta": {
+        "task": "product_edit-00",
+        "step": 1,
+        "task_steps": 3,
+        "product": "mug",
+        "edit": "background",
+        "keep_box": [
+          0.37,
+          0.39,
+          0.67,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
+        "source_image": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/mug-red-1024x1024-a09d9b4324.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-00-e2",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 133.77350345801096,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.999,
+        "overall_similarity": 0.9597,
+        "local_change": 0.2483,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "196c3fb998cd30a6",
+      "meta": {
+        "task": "product_edit-00",
+        "step": 2,
+        "task_steps": 3,
+        "product": "mug",
+        "edit": "add_object",
+        "keep_box": [
+          0.37,
+          0.39,
+          0.67,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
+        "source_from_step": 1,
+        "source_image": "outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T130349Z/images/product_edit-00-e1.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-00-e3",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 134.38994000002276,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.8339,
+        "overall_similarity": 0.9558,
+        "local_change": 0.273,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "07b8265141bd5e53",
+      "meta": {
+        "task": "product_edit-00",
+        "step": 3,
+        "task_steps": 3,
+        "product": "mug",
+        "edit": "relight",
+        "keep_box": [
+          0.37,
+          0.39,
+          0.67,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
+        "source_from_step": 2,
+        "source_image": "outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T130349Z/images/product_edit-00-e2.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-01-e1",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 103.5025978749618,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.5345,
+        "overall_similarity": 0.2805,
+        "local_change": 0.5447,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "9d8e36eadcc0fa73",
+      "meta": {
+        "task": "product_edit-01",
+        "step": 1,
+        "task_steps": 3,
+        "product": "gift_box",
+        "edit": "background",
+        "keep_box": [
+          0.33,
+          0.31,
+          0.67,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
+        "source_image": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/gift_box-blue-1024x1024-bd4a2d8677.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-01-e2",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 135.29940783395432,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.9911,
+        "overall_similarity": 0.9453,
+        "local_change": 0.275,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "c62f8268e8c0bda2",
+      "meta": {
+        "task": "product_edit-01",
+        "step": 2,
+        "task_steps": 3,
+        "product": "gift_box",
+        "edit": "add_object",
+        "keep_box": [
+          0.33,
+          0.31,
+          0.67,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
+        "source_from_step": 1,
+        "source_image": "outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T130349Z/images/product_edit-01-e1.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-01-e3",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 133.57104966707993,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.9804,
+        "overall_similarity": 0.6879,
+        "local_change": 0.5294,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "a38f8bcfc1787a44",
+      "meta": {
+        "task": "product_edit-01",
+        "step": 3,
+        "task_steps": 3,
+        "product": "gift_box",
+        "edit": "relight",
+        "keep_box": [
+          0.33,
+          0.31,
+          0.67,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
+        "source_from_step": 2,
+        "source_image": "outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T130349Z/images/product_edit-01-e2.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-02-e1",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 70.21275179099757,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.1873,
+        "overall_similarity": 0.0805,
+        "local_change": 0.3196,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "199d92a883122987",
+      "meta": {
+        "task": "product_edit-02",
+        "step": 1,
+        "task_steps": 3,
+        "product": "vase",
+        "edit": "background",
+        "keep_box": [
+          0.37,
+          0.31,
+          0.63,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/vase-yellow-1024x1024-mask-335f29fe0e.png",
+        "source_image": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/vase-yellow-1024x1024-4102e26c91.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-02-e2",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 140.67449000000488,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.2621,
+        "overall_similarity": 0.7336,
+        "local_change": 0.1627,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "2dbbc23ff6c87aec",
+      "meta": {
+        "task": "product_edit-02",
+        "step": 2,
+        "task_steps": 3,
+        "product": "vase",
+        "edit": "add_object",
+        "keep_box": [
+          0.37,
+          0.31,
+          0.63,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/vase-yellow-1024x1024-mask-335f29fe0e.png",
+        "source_from_step": 1,
+        "source_image": "outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T130349Z/images/product_edit-02-e1.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-02-e3",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 128.80125125008635,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.9368,
+        "overall_similarity": 0.8421,
+        "local_change": 0.348,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "08f77887e1d7770e",
+      "meta": {
+        "task": "product_edit-02",
+        "step": 3,
+        "task_steps": 3,
+        "product": "vase",
+        "edit": "relight",
+        "keep_box": [
+          0.37,
+          0.31,
+          0.63,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/vase-yellow-1024x1024-mask-335f29fe0e.png",
+        "source_from_step": 2,
+        "source_image": "outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T130349Z/images/product_edit-02-e2.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-03-e1",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 36.3055782080628,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.7878,
+        "overall_similarity": 0.1662,
+        "local_change": 0.8399,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "275b6e7074a99512",
+      "meta": {
+        "task": "product_edit-03",
+        "step": 1,
+        "task_steps": 3,
+        "product": "beach_ball",
+        "edit": "background",
+        "keep_box": [
+          0.35,
+          0.43,
+          0.65,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/beach_ball-green-1024x1024-mask-912358ff44.png",
+        "source_image": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/beach_ball-green-1024x1024-acf49dd419.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-03-e2",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 134.56039587501436,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.9986,
+        "overall_similarity": 0.9316,
+        "local_change": 0.2994,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "23c8da6e0ea237ad",
+      "meta": {
+        "task": "product_edit-03",
+        "step": 2,
+        "task_steps": 3,
+        "product": "beach_ball",
+        "edit": "add_object",
+        "keep_box": [
+          0.35,
+          0.43,
+          0.65,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/beach_ball-green-1024x1024-mask-912358ff44.png",
+        "source_from_step": 1,
+        "source_image": "outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T130349Z/images/product_edit-03-e1.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-03-e3",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 133.97881970799062,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.735,
+        "overall_similarity": 0.8831,
+        "local_change": 0.3247,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "db8664ec63e79895",
+      "meta": {
+        "task": "product_edit-03",
+        "step": 3,
+        "task_steps": 3,
+        "product": "beach_ball",
+        "edit": "relight",
+        "keep_box": [
+          0.35,
+          0.43,
+          0.65,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/beach_ball-green-1024x1024-mask-912358ff44.png",
+        "source_from_step": 2,
+        "source_image": "outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T130349Z/images/product_edit-03-e2.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-04-e1",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 134.67602758307476,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.0984,
+        "overall_similarity": 0.0013,
+        "local_change": 0.8152,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "1ea12c70d813a0ee",
+      "meta": {
+        "task": "product_edit-04",
+        "step": 1,
+        "task_steps": 3,
+        "product": "bottle",
+        "edit": "background",
+        "keep_box": [
+          0.42,
+          0.28,
+          0.58,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/bottle-orange-1024x1024-mask-d66262f152.png",
+        "source_image": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/bottle-orange-1024x1024-5cd701a837.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-04-e2",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 37.89326087501831,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.0,
+        "overall_similarity": 0.8518,
+        "local_change": 0.2783,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "88a2b052f786ce4e",
+      "meta": {
+        "task": "product_edit-04",
+        "step": 2,
+        "task_steps": 3,
+        "product": "bottle",
+        "edit": "add_object",
+        "keep_box": [
+          0.42,
+          0.28,
+          0.58,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/bottle-orange-1024x1024-mask-d66262f152.png",
+        "source_from_step": 1,
+        "source_image": "outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T130349Z/images/product_edit-04-e1.png"
+      },
+      "passed": true
+    },
+    {
+      "id": "product_edit-04-e3",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 43.04079541703686,
+      "checks_passed": true,
+      "score": {
+        "keep_similarity": 0.0,
+        "overall_similarity": 0.6924,
+        "local_change": 0.3675,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4151e227a52c7f5d",
+      "meta": {
+        "task": "product_edit-04",
+        "step": 3,
+        "task_steps": 3,
+        "product": "bottle",
+        "edit": "relight",
+        "keep_box": [
+          0.42,
+          0.28,
+          0.58,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/bottle-orange-1024x1024-mask-d66262f152.png",
+        "source_from_step": 2,
+        "source_image": "outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T130349Z/images/product_edit-04-e2.png"
+      },
+      "passed": true
+    }
+  ]
+}

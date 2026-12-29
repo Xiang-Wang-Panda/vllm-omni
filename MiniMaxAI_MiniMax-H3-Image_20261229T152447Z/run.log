@@ -1,0 +1,69 @@
+[agentic] 27 trajectories, 101 steps from built-in sample 'coloring_page', categories: coloring_page
+[agentic] 27 trajectories, 101 steps (a trajectory is delivered only if every step passes)
+[agentic] splitting the report by: complexity, format, subject
+[agentic]   not task: names the trajectory rather than grouping it
+[agentic] 10/27 trajectories, 38 images passed
+[agentic] 20/27 trajectories, 75 images passed
+[agentic] 27/27 trajectories, 98 images passed
+──────────────────────────────────────────────────────────────
+  MiniMaxAI/MiniMax-H3-Image  ·  6 steps  ·  concurrency 4
+──────────────────────────────────────────────────────────────
+  AGENT TASKS    92.6% delivered   [77%–98%]   27 trajectories
+                median 4 images each, longest 4
+
+  trajectories delivered by complexity
+      medium                100%   of 9
+      simple                100%   of 9
+      detailed               78%   of 9
+
+  trajectories delivered by format
+      square                100%   of 9
+      a4_portrait            89%   of 9
+      us_letter_portrait     89%   of 9
+
+  trajectories delivered by subject
+      animals               100%   of 4
+      fantasy               100%   of 5
+      food                  100%   of 3
+      holidays              100%   of 4
+      nature                100%   of 3
+      vehicles              100%   of 4
+      patterns               50%   of 4
+
+  images         97.0% accepted
+  latency       p50 5.69s   p90 11.72s   p99 14.01s   (incl. queueing, concurrency 4)
+  throughput    31.35 images/min
+  cost          $0.00219 per accepted image
+  coverage      101/101 of the dataset (100%)
+
+  what failed   (coloring_page)
+      check              images it rejected   trajectories it cost
+      enough_regions                 3%                2
+
+  images by complexity
+      detailed             90% accepted
+      medium              100% accepted
+      simple              100% accepted
+
+  images by format
+      a4_portrait          94% accepted
+      us_letter_portrait   97% accepted
+      square              100% accepted
+
+  images by subject
+      patterns             75% accepted
+      animals             100% accepted
+      fantasy             100% accepted
+      food                100% accepted
+      holidays            100% accepted
+      nature              100% accepted
+      vehicles            100% accepted
+
+  tasks broke first at
+      step 1: 1   step 2: 1
+
+  note          structural checks only: they say an image is usable of its
+                kind, not that it is the image the request described
+
+  outputs/agentic_bench/MiniMaxAI_MiniMax-H3-Image_20261229T152447Z
+──────────────────────────────────────────────────────────────

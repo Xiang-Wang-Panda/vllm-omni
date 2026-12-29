@@ -1,0 +1,3204 @@
+{
+  "results": [
+    {
+      "id": "coloring_page-000",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.454613416921347,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.1387,
+        "fill_fraction": 0.0,
+        "closed_regions": 126,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "e1d1bf14ce1cd25f",
+      "meta": {
+        "subject": "patterns",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-001",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.2084822920151055,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0013,
+        "ink_fraction": 0.0857,
+        "fill_fraction": 0.0008,
+        "closed_regions": 72,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "e02b7ded1b6d5231",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-002",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 12.383481916971505,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0019,
+        "ink_fraction": 0.0877,
+        "fill_fraction": 0.0,
+        "closed_regions": 118,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "109805fe96c3bcd7",
+      "meta": {
+        "subject": "food",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-003",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.771674958989024,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0039,
+        "ink_fraction": 0.1146,
+        "fill_fraction": 0.0,
+        "closed_regions": 16,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "ebda6cbb6dae4fca",
+      "meta": {
+        "subject": "patterns",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-004",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.003624042030424,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0429,
+        "fill_fraction": 0.0,
+        "closed_regions": 64,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "6443bfc309a27356",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-005",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.961166916997172,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0007,
+        "ink_fraction": 0.0954,
+        "fill_fraction": 0.0,
+        "closed_regions": 96,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "2145a34592c80760",
+      "meta": {
+        "subject": "animals",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-006",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.6293461669702083,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0934,
+        "fill_fraction": 0.0008,
+        "closed_regions": 12,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "5624d0834c42f571",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-007",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.534178125089966,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0913,
+        "fill_fraction": 0.0,
+        "closed_regions": 297,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "0639ddce3daf73e2",
+      "meta": {
+        "subject": "nature",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-008",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.6647660000016913,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.1127,
+        "fill_fraction": 0.0,
+        "closed_regions": 160,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "18085ce810b060ef",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-009",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.382163208909333,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1698,
+        "fill_fraction": 0.0026,
+        "closed_regions": 29,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d9efce38808b2ed5",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "toddler",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-010",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.657631417037919,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1273,
+        "fill_fraction": 0.0,
+        "closed_regions": 195,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "ebda6cbb6dae4fca",
+      "meta": {
+        "subject": "patterns",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-011",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.8903860410209745,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0858,
+        "fill_fraction": 0.0,
+        "closed_regions": 251,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d4afefb62854e52d",
+      "meta": {
+        "subject": "food",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-012",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.52628175006248,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1364,
+        "fill_fraction": 0.0,
+        "closed_regions": 16,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "51d3de5524960717",
+      "meta": {
+        "subject": "food",
+        "audience": "toddler",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-013",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.5954575840150937,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0706,
+        "fill_fraction": 0.0,
+        "closed_regions": 98,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3a7d4cea1e126f14",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-014",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.075776041019708,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.1015,
+        "fill_fraction": 0.0,
+        "closed_regions": 144,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "531e0f98f6a1caf5",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-015",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.137785458005965,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1495,
+        "fill_fraction": 0.0091,
+        "closed_regions": 30,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "505e813cf5dbf678",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-016",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.856933625065722,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0521,
+        "fill_fraction": 0.0,
+        "closed_regions": 45,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4b3166ae7a3e1741",
+      "meta": {
+        "subject": "nature",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-017",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.295979917049408,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.006,
+        "ink_fraction": 0.1116,
+        "fill_fraction": 0.0,
+        "closed_regions": 171,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "ebda6cbb6dae4fca",
+      "meta": {
+        "subject": "patterns",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-018",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 11.756045041955076,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0013,
+        "ink_fraction": 0.1123,
+        "fill_fraction": 0.0,
+        "closed_regions": 0,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "c70f4d1e3e8cb5dd",
+      "meta": {
+        "subject": "patterns",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-019",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.0840338750276715,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0727,
+        "fill_fraction": 0.0,
+        "closed_regions": 104,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "b9ff12618c48c897",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-020",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.845352999982424,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.001,
+        "ink_fraction": 0.1055,
+        "fill_fraction": 0.0,
+        "closed_regions": 294,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4374102ee62bc68f",
+      "meta": {
+        "subject": "nature",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-021",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.660857166978531,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1155,
+        "fill_fraction": 0.0071,
+        "closed_regions": 14,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3943d8185b5f7fe5",
+      "meta": {
+        "subject": "animals",
+        "audience": "toddler",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-022",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.762648042058572,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0706,
+        "fill_fraction": 0.0,
+        "closed_regions": 98,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3a7d4cea1e126f14",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-023",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.9472368749557063,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0827,
+        "fill_fraction": 0.0,
+        "closed_regions": 92,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "6c643edb158d6f0f",
+      "meta": {
+        "subject": "animals",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-024",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.036359625053592,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1398,
+        "fill_fraction": 0.0,
+        "closed_regions": 50,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "98a248992202127e",
+      "meta": {
+        "subject": "food",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-025",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.712742417003028,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0994,
+        "fill_fraction": 0.0061,
+        "closed_regions": 40,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "38d1d1565da58fb1",
+      "meta": {
+        "subject": "animals",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-026",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 12.00941995892208,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0028,
+        "ink_fraction": 0.0847,
+        "fill_fraction": 0.0,
+        "closed_regions": 52,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "bbdb621db365fe2e",
+      "meta": {
+        "subject": "nature",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-027",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.468508708989248,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1519,
+        "fill_fraction": 0.0951,
+        "closed_regions": 7,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": false,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "30d777f8c74406fa",
+      "meta": {
+        "subject": "food",
+        "audience": "toddler",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-028",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.528119666967541,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0493,
+        "fill_fraction": 0.0,
+        "closed_regions": 47,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "86c2591cbd9ccf01",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-029",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.55049108399544,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0013,
+        "ink_fraction": 0.1123,
+        "fill_fraction": 0.0,
+        "closed_regions": 0,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "c70f4d1e3e8cb5dd",
+      "meta": {
+        "subject": "patterns",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-030",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.967804542044178,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1244,
+        "fill_fraction": 0.0037,
+        "closed_regions": 20,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "c0ccd26547650144",
+      "meta": {
+        "subject": "nature",
+        "audience": "toddler",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-031",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.644308291957714,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0617,
+        "fill_fraction": 0.0,
+        "closed_regions": 94,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "30d4cff38084d1e3",
+      "meta": {
+        "subject": "holidays",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-032",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.113405917072669,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0724,
+        "fill_fraction": 0.0,
+        "closed_regions": 231,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "fc8165c139806382",
+      "meta": {
+        "subject": "food",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-033",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.39144420903176,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1376,
+        "fill_fraction": 0.0035,
+        "closed_regions": 28,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "0bf9ad771acac394",
+      "meta": {
+        "subject": "nature",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-034",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.437402041978203,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0012,
+        "ink_fraction": 0.1047,
+        "fill_fraction": 0.0,
+        "closed_regions": 351,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "84993e6e0d7ab906",
+      "meta": {
+        "subject": "patterns",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-035",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.796294792089611,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0004,
+        "ink_fraction": 0.0956,
+        "fill_fraction": 0.0,
+        "closed_regions": 85,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "f9b7fabc341732d1",
+      "meta": {
+        "subject": "animals",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-036",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.532915290910751,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1172,
+        "fill_fraction": 0.0645,
+        "closed_regions": 8,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": false,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "98cad35fd569e192",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "toddler",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-037",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.814146416960284,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0479,
+        "fill_fraction": 0.0015,
+        "closed_regions": 28,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "851925f8179dc177",
+      "meta": {
+        "subject": "animals",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-038",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 11.50363416702021,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0006,
+        "ink_fraction": 0.0945,
+        "fill_fraction": 0.0,
+        "closed_regions": 45,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "16e08acdd3d56d71",
+      "meta": {
+        "subject": "holidays",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-039",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.173843665979803,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1309,
+        "fill_fraction": 0.0033,
+        "closed_regions": 17,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3459e2eae45dd2d7",
+      "meta": {
+        "subject": "animals",
+        "audience": "toddler",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-040",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.914364416967146,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0038,
+        "ink_fraction": 0.0969,
+        "fill_fraction": 0.0,
+        "closed_regions": 584,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "1becd7ebb57d5c29",
+      "meta": {
+        "subject": "patterns",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-041",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.214565249974839,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0003,
+        "shading_fraction": 0.0051,
+        "ink_fraction": 0.0896,
+        "fill_fraction": 0.0,
+        "closed_regions": 4,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "3bbdb6a8bb7d7a6f",
+      "meta": {
+        "subject": "patterns",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-042",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.275513999979012,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1819,
+        "fill_fraction": 0.0139,
+        "closed_regions": 30,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "412328021c81fa03",
+      "meta": {
+        "subject": "holidays",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-043",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.707756916992366,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0022,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0349,
+        "fill_fraction": 0.0,
+        "closed_regions": 27,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "0f8a1307879b590c",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-044",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.260056833969429,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.1127,
+        "fill_fraction": 0.0,
+        "closed_regions": 160,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "18085ce810b060ef",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-045",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 11.113021499942988,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0977,
+        "fill_fraction": 0.0,
+        "closed_regions": 18,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4efc162d4d1d893c",
+      "meta": {
+        "subject": "nature",
+        "audience": "toddler",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-046",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.423466167063452,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0479,
+        "fill_fraction": 0.0015,
+        "closed_regions": 28,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "851925f8179dc177",
+      "meta": {
+        "subject": "animals",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-047",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 11.265188207966276,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0032,
+        "ink_fraction": 0.0987,
+        "fill_fraction": 0.0,
+        "closed_regions": 194,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d9f851bde2ac67ac",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-048",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.627001250046305,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0964,
+        "fill_fraction": 0.0024,
+        "closed_regions": 10,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "5fa869ec87c7ca64",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "toddler",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-049",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.9815551249776036,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0008,
+        "shading_fraction": 0.0005,
+        "ink_fraction": 0.0314,
+        "fill_fraction": 0.0,
+        "closed_regions": 36,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "38e9d2f0b1cfc9da",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-050",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.539026958984323,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0065,
+        "ink_fraction": 0.0813,
+        "fill_fraction": 0.0,
+        "closed_regions": 63,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "9be98eb9c261252f",
+      "meta": {
+        "subject": "nature",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-051",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.130527042085305,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1514,
+        "fill_fraction": 0.0018,
+        "closed_regions": 48,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "8067786b3478740b",
+      "meta": {
+        "subject": "holidays",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-052",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.7363088328856975,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1224,
+        "fill_fraction": 0.0,
+        "closed_regions": 59,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "01c8159ed605690f",
+      "meta": {
+        "subject": "patterns",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-053",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.685430375044234,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0002,
+        "ink_fraction": 0.0887,
+        "fill_fraction": 0.0,
+        "closed_regions": 136,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "78e7c79419f19635",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-054",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.801420415984467,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0977,
+        "fill_fraction": 0.0,
+        "closed_regions": 18,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4efc162d4d1d893c",
+      "meta": {
+        "subject": "nature",
+        "audience": "toddler",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-055",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 12.334634750033729,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0805,
+        "fill_fraction": 0.0,
+        "closed_regions": 62,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3740fe4559090dea",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-056",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.173257792019285,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.103,
+        "fill_fraction": 0.0,
+        "closed_regions": 144,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "cab12faa2d4b1a21",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-057",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.013277207966894,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0003,
+        "shading_fraction": 0.0051,
+        "ink_fraction": 0.0896,
+        "fill_fraction": 0.0,
+        "closed_regions": 4,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "3bbdb6a8bb7d7a6f",
+      "meta": {
+        "subject": "patterns",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-058",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.076080875005573,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0002,
+        "ink_fraction": 0.0813,
+        "fill_fraction": 0.0,
+        "closed_regions": 152,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4bbbe46fe55d9e23",
+      "meta": {
+        "subject": "nature",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-059",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.544106459012255,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1114,
+        "fill_fraction": 0.0,
+        "closed_regions": 191,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "5b92f0549f975ae0",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-060",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.6088637500070035,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1259,
+        "fill_fraction": 0.0051,
+        "closed_regions": 17,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4564e7618755069d",
+      "meta": {
+        "subject": "animals",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-061",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.069291417021304,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0837,
+        "fill_fraction": 0.0,
+        "closed_regions": 155,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "962f6ad8d2d5d44b",
+      "meta": {
+        "subject": "food",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-062",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.705466417013668,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.001,
+        "ink_fraction": 0.1028,
+        "fill_fraction": 0.0,
+        "closed_regions": 0,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "ebda6cbb6dae4fca",
+      "meta": {
+        "subject": "patterns",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-063",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.623541292035952,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0977,
+        "fill_fraction": 0.0,
+        "closed_regions": 18,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4efc162d4d1d893c",
+      "meta": {
+        "subject": "nature",
+        "audience": "toddler",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-064",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.139156499993987,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1273,
+        "fill_fraction": 0.0,
+        "closed_regions": 195,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "ebda6cbb6dae4fca",
+      "meta": {
+        "subject": "patterns",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-065",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.55792770802509,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0002,
+        "ink_fraction": 0.0965,
+        "fill_fraction": 0.0,
+        "closed_regions": 15,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "86e1d10b214c85a1",
+      "meta": {
+        "subject": "animals",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-066",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.51132695900742,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1309,
+        "fill_fraction": 0.0033,
+        "closed_regions": 17,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3459e2eae45dd2d7",
+      "meta": {
+        "subject": "animals",
+        "audience": "toddler",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-067",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.591802125098184,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0504,
+        "fill_fraction": 0.0,
+        "closed_regions": 45,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "dc6ea0fef4461841",
+      "meta": {
+        "subject": "holidays",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-068",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.6184116249205545,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0761,
+        "fill_fraction": 0.0,
+        "closed_regions": 68,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "076e3c6ad4bf9048",
+      "meta": {
+        "subject": "food",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-069",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.742771042045206,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1822,
+        "fill_fraction": 0.0036,
+        "closed_regions": 30,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "2cbdb863b8a35d03",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-070",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.666506208013743,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0834,
+        "fill_fraction": 0.0,
+        "closed_regions": 121,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "8f9715881ac8d70c",
+      "meta": {
+        "subject": "holidays",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-071",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.460303416941315,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.1161,
+        "fill_fraction": 0.0,
+        "closed_regions": 67,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "05e8fb0fbb091b0b",
+      "meta": {
+        "subject": "food",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-072",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.43702004197985,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1519,
+        "fill_fraction": 0.0951,
+        "closed_regions": 7,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": false,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "30d777f8c74406fa",
+      "meta": {
+        "subject": "food",
+        "audience": "toddler",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-073",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.582418959005736,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0007,
+        "ink_fraction": 0.0887,
+        "fill_fraction": 0.0,
+        "closed_regions": 152,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "00d33ed41b4ef8e4",
+      "meta": {
+        "subject": "holidays",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-074",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 12.88583225000184,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0795,
+        "fill_fraction": 0.0,
+        "closed_regions": 81,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "7387d539a5635d04",
+      "meta": {
+        "subject": "holidays",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-075",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.3298146249726415,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1622,
+        "fill_fraction": 0.0142,
+        "closed_regions": 14,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4928c45e2e985e5d",
+      "meta": {
+        "subject": "animals",
+        "audience": "toddler",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-076",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.630697082960978,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0004,
+        "ink_fraction": 0.0552,
+        "fill_fraction": 0.0,
+        "closed_regions": 78,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "8ee0c96984cf60c6",
+      "meta": {
+        "subject": "nature",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-077",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.068065542029217,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.1015,
+        "fill_fraction": 0.0,
+        "closed_regions": 144,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "531e0f98f6a1caf5",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-078",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.8642188749508932,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1776,
+        "fill_fraction": 0.0439,
+        "closed_regions": 11,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": false,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "b5b2972d1f6c51c3",
+      "meta": {
+        "subject": "food",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-079",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 11.862487459089607,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1321,
+        "fill_fraction": 0.0,
+        "closed_regions": 219,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4b7d1f9fd442d92a",
+      "meta": {
+        "subject": "patterns",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-080",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.672167000011541,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0401,
+        "fill_fraction": 0.0,
+        "closed_regions": 56,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "65501067a0858a96",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-081",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.682141999946907,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1394,
+        "fill_fraction": 0.0031,
+        "closed_regions": 30,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "2e0d90ff09ff5c55",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "toddler",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-082",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.72159841703251,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0696,
+        "fill_fraction": 0.0,
+        "closed_regions": 84,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "5eb482b0adb91d93",
+      "meta": {
+        "subject": "holidays",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-083",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.250523249967955,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0385,
+        "fill_fraction": 0.0,
+        "closed_regions": 82,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d428172ce1c193be",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-084",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.386939499992877,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1986,
+        "fill_fraction": 0.0598,
+        "closed_regions": 21,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": false,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "4bd5f6541df5125e",
+      "meta": {
+        "subject": "holidays",
+        "audience": "toddler",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-085",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.517390334047377,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0001,
+        "shading_fraction": 0.0015,
+        "ink_fraction": 0.0899,
+        "fill_fraction": 0.0,
+        "closed_regions": 141,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "8ae4135306ded7f9",
+      "meta": {
+        "subject": "patterns",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-086",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.680500791990198,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0002,
+        "ink_fraction": 0.0838,
+        "fill_fraction": 0.0,
+        "closed_regions": 93,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "17a724c5887e4d19",
+      "meta": {
+        "subject": "animals",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-087",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.4077595830895,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1277,
+        "fill_fraction": 0.0009,
+        "closed_regions": 16,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "353c15b90db0f782",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-088",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.154408250004053,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1224,
+        "fill_fraction": 0.0,
+        "closed_regions": 59,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "01c8159ed605690f",
+      "meta": {
+        "subject": "patterns",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-089",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.573424750007689,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0002,
+        "ink_fraction": 0.0898,
+        "fill_fraction": 0.0,
+        "closed_regions": 22,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "c1e29e71b8420d0f",
+      "meta": {
+        "subject": "nature",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-090",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 11.99190429202281,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1394,
+        "fill_fraction": 0.0031,
+        "closed_regions": 30,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "2e0d90ff09ff5c55",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "toddler",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-091",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.715237291995436,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0696,
+        "fill_fraction": 0.0,
+        "closed_regions": 120,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "ca83b256e58747a9",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "kids",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-092",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.854253374971449,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0858,
+        "fill_fraction": 0.0,
+        "closed_regions": 251,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d4afefb62854e52d",
+      "meta": {
+        "subject": "food",
+        "audience": "adult",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-093",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.769406666047871,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1155,
+        "fill_fraction": 0.0071,
+        "closed_regions": 14,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3943d8185b5f7fe5",
+      "meta": {
+        "subject": "animals",
+        "audience": "toddler",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-094",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.540565332979895,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0714,
+        "fill_fraction": 0.0,
+        "closed_regions": 93,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "5bd305067cae90fb",
+      "meta": {
+        "subject": "food",
+        "audience": "kids",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-095",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.392340832971968,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0003,
+        "ink_fraction": 0.108,
+        "fill_fraction": 0.0,
+        "closed_regions": 17,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "51959628524cd3f0",
+      "meta": {
+        "subject": "nature",
+        "audience": "adult",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_page-096",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.641336165950634,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1575,
+        "fill_fraction": 0.0058,
+        "closed_regions": 25,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "9178865c244d8349",
+      "meta": {
+        "subject": "fantasy",
+        "audience": "toddler",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-097",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.747656375053339,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0947,
+        "fill_fraction": 0.0012,
+        "closed_regions": 75,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "824acf1d93054a51",
+      "meta": {
+        "subject": "animals",
+        "audience": "kids",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-098",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.976169624947943,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0881,
+        "fill_fraction": 0.0,
+        "closed_regions": 119,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "bfcd79a355295634",
+      "meta": {
+        "subject": "animals",
+        "audience": "adult",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_page-099",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.210495915962383,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1265,
+        "fill_fraction": 0.0038,
+        "closed_regions": 9,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "75ab79890acd1c86",
+      "meta": {
+        "subject": "vehicles",
+        "audience": "toddler",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    }
+  ]
+}

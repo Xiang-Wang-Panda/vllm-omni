@@ -1,0 +1,3438 @@
+{
+  "results": [
+    {
+      "id": "coloring_book-00-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.092454000026919,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1429,
+        "fill_fraction": 0.0043,
+        "closed_regions": 11,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d6b3463afd13c4fc",
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-00-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.931210499955341,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1568,
+        "fill_fraction": 0.0,
+        "closed_regions": 70,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "f6bfffd2c748b0d8",
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-00-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.296109874965623,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1792,
+        "fill_fraction": 0.0,
+        "closed_regions": 11,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d2be2acbb431c246",
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-00-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.341917125042528,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1554,
+        "fill_fraction": 0.0037,
+        "closed_regions": 39,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "e5fd1bc442910832",
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-01-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.8457443750230595,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0819,
+        "fill_fraction": 0.0013,
+        "closed_regions": 155,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "b63fa6d492172933",
+      "meta": {
+        "task": "coloring_book-01",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-01-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 13.152589917066507,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0662,
+        "fill_fraction": 0.0073,
+        "closed_regions": 74,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "60abc20fa714986e",
+      "meta": {
+        "task": "coloring_book-01",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-01-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.9142437919508666,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.067,
+        "fill_fraction": 0.0,
+        "closed_regions": 82,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "e375dc44671ae025",
+      "meta": {
+        "task": "coloring_book-01",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-01-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.704363874974661,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0805,
+        "fill_fraction": 0.0,
+        "closed_regions": 62,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3740fe4559090dea",
+      "meta": {
+        "task": "coloring_book-01",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-02-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.459901583031751,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0005,
+        "ink_fraction": 0.1093,
+        "fill_fraction": 0.0,
+        "closed_regions": 328,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "5b40324e0ea91a49",
+      "meta": {
+        "task": "coloring_book-02",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-02-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.0123861249303445,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0005,
+        "ink_fraction": 0.1087,
+        "fill_fraction": 0.0,
+        "closed_regions": 75,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "5ca6b3b21b271479",
+      "meta": {
+        "task": "coloring_book-02",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-02-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.392145916004665,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0006,
+        "ink_fraction": 0.0904,
+        "fill_fraction": 0.0,
+        "closed_regions": 168,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3c17aa68f21a4e96",
+      "meta": {
+        "task": "coloring_book-02",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-02-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.830362666980363,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.001,
+        "ink_fraction": 0.1055,
+        "fill_fraction": 0.0,
+        "closed_regions": 707,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4374102ee62bc68f",
+      "meta": {
+        "task": "coloring_book-02",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-03-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.798105459078215,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1622,
+        "fill_fraction": 0.0038,
+        "closed_regions": 14,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4928c45e2e985e5d",
+      "meta": {
+        "task": "coloring_book-03",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-03-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.992188207921572,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1155,
+        "fill_fraction": 0.0041,
+        "closed_regions": 14,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3943d8185b5f7fe5",
+      "meta": {
+        "task": "coloring_book-03",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-03-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.878034249995835,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1055,
+        "fill_fraction": 0.0017,
+        "closed_regions": 12,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "e04390e8b89e41ce",
+      "meta": {
+        "task": "coloring_book-03",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-03-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.755440792068839,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1208,
+        "fill_fraction": 0.0,
+        "closed_regions": 22,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "7e87a1cbd31e7aff",
+      "meta": {
+        "task": "coloring_book-03",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-04-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 12.165413249982521,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0388,
+        "fill_fraction": 0.0,
+        "closed_regions": 32,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "e85bcfb0be67eb5d",
+      "meta": {
+        "task": "coloring_book-04",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-04-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.034529499942437,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0597,
+        "fill_fraction": 0.0,
+        "closed_regions": 110,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "1a8abba1d128b3a7",
+      "meta": {
+        "task": "coloring_book-04",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-04-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.370463749975897,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0706,
+        "fill_fraction": 0.0,
+        "closed_regions": 98,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "3a7d4cea1e126f14",
+      "meta": {
+        "task": "coloring_book-04",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-04-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.647842540987767,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0008,
+        "shading_fraction": 0.0005,
+        "ink_fraction": 0.0314,
+        "fill_fraction": 0.0,
+        "closed_regions": 36,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "38e9d2f0b1cfc9da",
+      "meta": {
+        "task": "coloring_book-04",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-05-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.859051582985558,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0724,
+        "fill_fraction": 0.0,
+        "closed_regions": 638,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "fc8165c139806382",
+      "meta": {
+        "task": "coloring_book-05",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-05-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 13.645632458035834,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0761,
+        "fill_fraction": 0.0,
+        "closed_regions": 119,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "076e3c6ad4bf9048",
+      "meta": {
+        "task": "coloring_book-05",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-05-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.842807082924992,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0028,
+        "ink_fraction": 0.0828,
+        "fill_fraction": 0.0,
+        "closed_regions": 569,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "7cfa9be63735d580",
+      "meta": {
+        "task": "coloring_book-05",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-06-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.185744082904421,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.102,
+        "fill_fraction": 0.0,
+        "closed_regions": 13,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "f16865641510729d",
+      "meta": {
+        "task": "coloring_book-06",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-06-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.246389333042316,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0934,
+        "fill_fraction": 0.0,
+        "closed_regions": 12,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "5624d0834c42f571",
+      "meta": {
+        "task": "coloring_book-06",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-06-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.057375334086828,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1429,
+        "fill_fraction": 0.0,
+        "closed_regions": 11,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "8b00ac9964137ad4",
+      "meta": {
+        "task": "coloring_book-06",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-06-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.233606791938655,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1277,
+        "fill_fraction": 0.0,
+        "closed_regions": 16,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "353c15b90db0f782",
+      "meta": {
+        "task": "coloring_book-06",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-07-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.250196915934794,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1224,
+        "fill_fraction": 0.0,
+        "closed_regions": 59,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "01c8159ed605690f",
+      "meta": {
+        "task": "coloring_book-07",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-07-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.384334750007838,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0012,
+        "ink_fraction": 0.1047,
+        "fill_fraction": 0.0,
+        "closed_regions": 351,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "84993e6e0d7ab906",
+      "meta": {
+        "task": "coloring_book-07",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-07-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.60968158300966,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1321,
+        "fill_fraction": 0.0,
+        "closed_regions": 219,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4b7d1f9fd442d92a",
+      "meta": {
+        "task": "coloring_book-07",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-08-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.775633624987677,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0074,
+        "ink_fraction": 0.1099,
+        "fill_fraction": 0.0,
+        "closed_regions": 894,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "f99a157429105913",
+      "meta": {
+        "task": "coloring_book-08",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-08-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 14.010028417105787,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0002,
+        "ink_fraction": 0.0898,
+        "fill_fraction": 0.0,
+        "closed_regions": 99,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "c1e29e71b8420d0f",
+      "meta": {
+        "task": "coloring_book-08",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-08-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.3570917079923674,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0004,
+        "ink_fraction": 0.1242,
+        "fill_fraction": 0.0,
+        "closed_regions": 108,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "aa2d863668f399d0",
+      "meta": {
+        "task": "coloring_book-08",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-08-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.687390208011493,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0028,
+        "ink_fraction": 0.0847,
+        "fill_fraction": 0.0,
+        "closed_regions": 223,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "bbdb621db365fe2e",
+      "meta": {
+        "task": "coloring_book-08",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-09-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.763475915999152,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1287,
+        "fill_fraction": 0.0061,
+        "closed_regions": 27,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "703a82e956e1f300",
+      "meta": {
+        "task": "coloring_book-09",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-09-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.73137100005988,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1357,
+        "fill_fraction": 0.0,
+        "closed_regions": 26,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "03055c080eeac277",
+      "meta": {
+        "task": "coloring_book-09",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-09-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.6658066669479012,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1373,
+        "fill_fraction": 0.0049,
+        "closed_regions": 8,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "fc3cc27991fefc28",
+      "meta": {
+        "task": "coloring_book-09",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-09-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.088277208968066,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1698,
+        "fill_fraction": 0.0,
+        "closed_regions": 29,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d9efce38808b2ed5",
+      "meta": {
+        "task": "coloring_book-09",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-10-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.90386987500824,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0479,
+        "fill_fraction": 0.0015,
+        "closed_regions": 28,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "851925f8179dc177",
+      "meta": {
+        "task": "coloring_book-10",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-10-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.367256624973379,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0414,
+        "fill_fraction": 0.0,
+        "closed_regions": 14,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "dcf33fb14525ed61",
+      "meta": {
+        "task": "coloring_book-10",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-10-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.212158042006195,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0726,
+        "fill_fraction": 0.0008,
+        "closed_regions": 76,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "b44dd7a99767292f",
+      "meta": {
+        "task": "coloring_book-10",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-10-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.575868583051488,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.065,
+        "fill_fraction": 0.0045,
+        "closed_regions": 24,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "c0248e79bee9994a",
+      "meta": {
+        "task": "coloring_book-10",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-11-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.995412916992791,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0019,
+        "ink_fraction": 0.0877,
+        "fill_fraction": 0.0,
+        "closed_regions": 663,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "109805fe96c3bcd7",
+      "meta": {
+        "task": "coloring_book-11",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-11-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 13.473017625045031,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1078,
+        "fill_fraction": 0.0,
+        "closed_regions": 208,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "7055156935d69fa7",
+      "meta": {
+        "task": "coloring_book-11",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-11-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 11.999475416028872,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0858,
+        "fill_fraction": 0.0,
+        "closed_regions": 456,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d4afefb62854e52d",
+      "meta": {
+        "task": "coloring_book-11",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-12-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.768049292033538,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1986,
+        "fill_fraction": 0.0,
+        "closed_regions": 21,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4bd5f6541df5125e",
+      "meta": {
+        "task": "coloring_book-12",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-12-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.382701708935201,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1469,
+        "fill_fraction": 0.0,
+        "closed_regions": 47,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "35e7eae06a666a22",
+      "meta": {
+        "task": "coloring_book-12",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-12-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.203552999999374,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1314,
+        "fill_fraction": 0.0,
+        "closed_regions": 44,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "41bc6c6acc4e4a3d",
+      "meta": {
+        "task": "coloring_book-12",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-12-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.274902500095777,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1356,
+        "fill_fraction": 0.0,
+        "closed_regions": 20,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "7eaf4aa6fb33b257",
+      "meta": {
+        "task": "coloring_book-12",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-13-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.098589790984988,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0001,
+        "shading_fraction": 0.0015,
+        "ink_fraction": 0.0899,
+        "fill_fraction": 0.0,
+        "closed_regions": 141,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "8ae4135306ded7f9",
+      "meta": {
+        "task": "coloring_book-13",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-13-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.977994874934666,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0003,
+        "ink_fraction": 0.114,
+        "fill_fraction": 0.0,
+        "closed_regions": 91,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "f6700201252a0b75",
+      "meta": {
+        "task": "coloring_book-13",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-13-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.433149042073637,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0038,
+        "ink_fraction": 0.0969,
+        "fill_fraction": 0.0,
+        "closed_regions": 584,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "1becd7ebb57d5c29",
+      "meta": {
+        "task": "coloring_book-13",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-14-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.221599166048691,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.058,
+        "fill_fraction": 0.0,
+        "closed_regions": 416,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "fe205b7a36c21ad7",
+      "meta": {
+        "task": "coloring_book-14",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-14-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.207559625036083,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0009,
+        "ink_fraction": 0.0807,
+        "fill_fraction": 0.0,
+        "closed_regions": 898,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "175e9bb811a63b09",
+      "meta": {
+        "task": "coloring_book-14",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-14-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.686954917036928,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0014,
+        "ink_fraction": 0.0752,
+        "fill_fraction": 0.0,
+        "closed_regions": 557,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "aefefc4f1a23ced5",
+      "meta": {
+        "task": "coloring_book-14",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-14-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.6682742920238525,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.1015,
+        "fill_fraction": 0.0,
+        "closed_regions": 473,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "531e0f98f6a1caf5",
+      "meta": {
+        "task": "coloring_book-14",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-15-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.595440500066616,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.2238,
+        "fill_fraction": 0.0,
+        "closed_regions": 77,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "958fac4ce90b03fe",
+      "meta": {
+        "task": "coloring_book-15",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-15-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 11.91297270799987,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1136,
+        "fill_fraction": 0.0,
+        "closed_regions": 14,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "4ea8ceaf056804f5",
+      "meta": {
+        "task": "coloring_book-15",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-15-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 12.175987874972634,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1376,
+        "fill_fraction": 0.0,
+        "closed_regions": 28,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "0bf9ad771acac394",
+      "meta": {
+        "task": "coloring_book-15",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-15-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 11.64284887490794,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1439,
+        "fill_fraction": 0.0,
+        "closed_regions": 27,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d5a54cce0290544c",
+      "meta": {
+        "task": "coloring_book-15",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-16-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.809472416061908,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0417,
+        "fill_fraction": 0.0,
+        "closed_regions": 41,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "b46fb99df7ca82e9",
+      "meta": {
+        "task": "coloring_book-16",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-16-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.905798249994405,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0022,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0349,
+        "fill_fraction": 0.0,
+        "closed_regions": 27,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "0f8a1307879b590c",
+      "meta": {
+        "task": "coloring_book-16",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-16-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.7122105829184875,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0735,
+        "fill_fraction": 0.0,
+        "closed_regions": 99,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "b42bc3a3f55f9a63",
+      "meta": {
+        "task": "coloring_book-16",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-16-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.173220416996628,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.072,
+        "fill_fraction": 0.0,
+        "closed_regions": 87,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "6591b697f745eccb",
+      "meta": {
+        "task": "coloring_book-16",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-17-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.8616314579267055,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.1161,
+        "fill_fraction": 0.0,
+        "closed_regions": 151,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "05e8fb0fbb091b0b",
+      "meta": {
+        "task": "coloring_book-17",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-17-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.652214500005357,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0958,
+        "fill_fraction": 0.0,
+        "closed_regions": 545,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "73e6843ca51006e1",
+      "meta": {
+        "task": "coloring_book-17",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-17-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.717452166019939,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0005,
+        "ink_fraction": 0.0949,
+        "fill_fraction": 0.0,
+        "closed_regions": 717,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "6206120b272ea035",
+      "meta": {
+        "task": "coloring_book-17",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-18-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.077251499984413,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1082,
+        "fill_fraction": 0.0023,
+        "closed_regions": 12,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "8bc5a2e203c34682",
+      "meta": {
+        "task": "coloring_book-18",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-18-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.6554124579997733,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1412,
+        "fill_fraction": 0.0,
+        "closed_regions": 23,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "cf12733a7d97b2c7",
+      "meta": {
+        "task": "coloring_book-18",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-18-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.8792256249580532,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1249,
+        "fill_fraction": 0.0068,
+        "closed_regions": 13,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "57de1f8e95a0e780",
+      "meta": {
+        "task": "coloring_book-18",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-18-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.053433708031662,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1626,
+        "fill_fraction": 0.0,
+        "closed_regions": 11,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "b5495de0ce8cda25",
+      "meta": {
+        "task": "coloring_book-18",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-19-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.8586265419144183,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0007,
+        "ink_fraction": 0.0887,
+        "fill_fraction": 0.0,
+        "closed_regions": 152,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "00d33ed41b4ef8e4",
+      "meta": {
+        "task": "coloring_book-19",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-19-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.800092749996111,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.057,
+        "fill_fraction": 0.0,
+        "closed_regions": 71,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "592db8f08b34890d",
+      "meta": {
+        "task": "coloring_book-19",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-19-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.792234624968842,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0696,
+        "fill_fraction": 0.0,
+        "closed_regions": 84,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "5eb482b0adb91d93",
+      "meta": {
+        "task": "coloring_book-19",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-19-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 7.885052541969344,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0984,
+        "fill_fraction": 0.0,
+        "closed_regions": 117,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "f141ef048df6a76c",
+      "meta": {
+        "task": "coloring_book-19",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-20-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.903883582912385,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.1387,
+        "fill_fraction": 0.0,
+        "closed_regions": 605,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "e1d1bf14ce1cd25f",
+      "meta": {
+        "task": "coloring_book-20",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-20-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.79368650005199,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0013,
+        "ink_fraction": 0.1123,
+        "fill_fraction": 0.0,
+        "closed_regions": 8,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "c70f4d1e3e8cb5dd",
+      "meta": {
+        "task": "coloring_book-20",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_book-20-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 11.716840707929805,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0002,
+        "ink_fraction": 0.1387,
+        "fill_fraction": 0.0,
+        "closed_regions": 494,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "ebda6cbb6dae4fca",
+      "meta": {
+        "task": "coloring_book-20",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-21-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.167164708022028,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1244,
+        "fill_fraction": 0.0,
+        "closed_regions": 17,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "234ee527bdd74c6a",
+      "meta": {
+        "task": "coloring_book-21",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-21-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.5524372500367463,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1027,
+        "fill_fraction": 0.0,
+        "closed_regions": 14,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "566ae600e3e2102e",
+      "meta": {
+        "task": "coloring_book-21",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-21-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.5597803340060636,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1587,
+        "fill_fraction": 0.003,
+        "closed_regions": 19,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "25295fa71daac806",
+      "meta": {
+        "task": "coloring_book-21",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-21-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.443866833928041,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1071,
+        "fill_fraction": 0.0,
+        "closed_regions": 11,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "9854d4415fa1b323",
+      "meta": {
+        "task": "coloring_book-21",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-22-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.750026374938898,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0607,
+        "fill_fraction": 0.0037,
+        "closed_regions": 25,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "b0d3acd4b04a684d",
+      "meta": {
+        "task": "coloring_book-22",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-22-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.136050208006054,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0437,
+        "fill_fraction": 0.0,
+        "closed_regions": 15,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d8300d527b5f7ace",
+      "meta": {
+        "task": "coloring_book-22",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-22-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.205537041998468,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0498,
+        "fill_fraction": 0.0,
+        "closed_regions": 38,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "503c926c39d0a308",
+      "meta": {
+        "task": "coloring_book-22",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-22-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 10.313158167060465,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.067,
+        "fill_fraction": 0.0006,
+        "closed_regions": 63,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "212da2cb15ed4d8d",
+      "meta": {
+        "task": "coloring_book-22",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-23-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.818883500061929,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0012,
+        "ink_fraction": 0.1057,
+        "fill_fraction": 0.0,
+        "closed_regions": 2,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "5f41b851f077af39",
+      "meta": {
+        "task": "coloring_book-23",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_book-23-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.421003958908841,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0039,
+        "ink_fraction": 0.1146,
+        "fill_fraction": 0.0,
+        "closed_regions": 232,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "ebda6cbb6dae4fca",
+      "meta": {
+        "task": "coloring_book-23",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-23-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.7605969170108438,
+      "checks_passed": false,
+      "score": {
+        "colored_fraction": 0.0003,
+        "shading_fraction": 0.0051,
+        "ink_fraction": 0.0896,
+        "fill_fraction": 0.0,
+        "closed_regions": 20,
+        "aspect_error": 0.0017,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": false,
+          "aspect_ratio": true
+        },
+        "passed": false
+      },
+      "digest": "3bbdb6a8bb7d7a6f",
+      "meta": {
+        "task": "coloring_book-23",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      },
+      "passed": false
+    },
+    {
+      "id": "coloring_book-24-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 12.19986845809035,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1495,
+        "fill_fraction": 0.0032,
+        "closed_regions": 30,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "505e813cf5dbf678",
+      "meta": {
+        "task": "coloring_book-24",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-24-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.31244062492624,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1575,
+        "fill_fraction": 0.0008,
+        "closed_regions": 25,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "9178865c244d8349",
+      "meta": {
+        "task": "coloring_book-24",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-24-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.204754707985558,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1158,
+        "fill_fraction": 0.0046,
+        "closed_regions": 6,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "21779dba01b41044",
+      "meta": {
+        "task": "coloring_book-24",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-24-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.527715125004761,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1822,
+        "fill_fraction": 0.0,
+        "closed_regions": 30,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "2cbdb863b8a35d03",
+      "meta": {
+        "task": "coloring_book-24",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "simple"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-25-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 8.883146457956173,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.0834,
+        "fill_fraction": 0.0,
+        "closed_regions": 121,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "8f9715881ac8d70c",
+      "meta": {
+        "task": "coloring_book-25",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-25-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.8962311670184135,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0016,
+        "ink_fraction": 0.0795,
+        "fill_fraction": 0.0,
+        "closed_regions": 110,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "93c82deb28c41741",
+      "meta": {
+        "task": "coloring_book-25",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-25-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 3.665668374975212,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0488,
+        "fill_fraction": 0.0,
+        "closed_regions": 66,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "485f32fad4afacd1",
+      "meta": {
+        "task": "coloring_book-25",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-25-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.070638290955685,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.0828,
+        "fill_fraction": 0.0,
+        "closed_regions": 87,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "8793adaf9a3703e1",
+      "meta": {
+        "task": "coloring_book-25",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "square",
+        "complexity": "medium"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-26-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.4146019170293584,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.059,
+        "fill_fraction": 0.0,
+        "closed_regions": 457,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "610ed7b26bed6478",
+      "meta": {
+        "task": "coloring_book-26",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-26-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.696457082987763,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0001,
+        "ink_fraction": 0.1127,
+        "fill_fraction": 0.0,
+        "closed_regions": 410,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "18085ce810b060ef",
+      "meta": {
+        "task": "coloring_book-26",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-26-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 6.736922707990743,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0068,
+        "ink_fraction": 0.0857,
+        "fill_fraction": 0.0,
+        "closed_regions": 155,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "68305d083aa5366a",
+      "meta": {
+        "task": "coloring_book-26",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    },
+    {
+      "id": "coloring_book-26-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 14.377068417030387,
+      "checks_passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.003,
+        "ink_fraction": 0.1101,
+        "fill_fraction": 0.0,
+        "closed_regions": 639,
+        "aspect_error": 0.0,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "f35efc22cdaf19c7",
+      "meta": {
+        "task": "coloring_book-26",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "detailed"
+      },
+      "passed": true
+    }
+  ]
+}

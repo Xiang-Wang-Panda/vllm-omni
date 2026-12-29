@@ -1,0 +1,160 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3-Image",
+  "timestamp": "2026-12-29T15:28:00.339807+00:00",
+  "instance_seed": 0,
+  "num_inference_steps": 6,
+  "guidance_scale": null,
+  "image_seed": 42,
+  "gen_param": {},
+  "concurrency": 4,
+  "datasets": [
+    "coloring_page"
+  ],
+  "budget": null,
+  "num_gpus": 2,
+  "gpu_hour_price": 2.0,
+  "benchmark_revision": "1d4569a26ed0f2041661114c242e73a25c85362e",
+  "subtypes": {
+    "coloring_page": {
+      "steps": 101,
+      "request_errors": 0,
+      "pass_rate": 0.9703,
+      "checks_pass_rate": 0.9703,
+      "prompt_sensitivity": {
+        "images": 101,
+        "distinct_images": 100,
+        "distinct_ratio": 0.9901,
+        "largest_cluster_share": 0.0198,
+        "degenerate": false
+      },
+      "check_rates": {
+        "aspect_ratio": 1.0,
+        "enough_regions": 0.9703,
+        "ink_amount": 1.0,
+        "no_color": 1.0,
+        "no_shading": 1.0,
+        "no_solid_fill": 1.0
+      },
+      "blame": {
+        "enough_regions": {
+          "images": 0.0297,
+          "trajectories_lost": 2
+        }
+      },
+      "pass_rate_by": {
+        "complexity": {
+          "detailed": 0.9032,
+          "medium": 1.0,
+          "simple": 1.0
+        },
+        "format": {
+          "a4_portrait": 0.9394,
+          "square": 1.0,
+          "us_letter_portrait": 0.9706
+        },
+        "subject": {
+          "animals": 1.0,
+          "fantasy": 1.0,
+          "food": 1.0,
+          "holidays": 1.0,
+          "nature": 1.0,
+          "patterns": 0.75,
+          "vehicles": 1.0
+        }
+      }
+    }
+  },
+  "agent_tasks": {
+    "tasks": 27,
+    "partial_tasks": 0,
+    "task_success_rate": 0.9259,
+    "task_success_95ci": [
+      0.7663,
+      0.9794
+    ],
+    "images_per_task": {
+      "median": 4,
+      "max": 4
+    },
+    "first_failing_step": {
+      "1": 1,
+      "2": 1
+    },
+    "success_by": {
+      "complexity": {
+        "detailed": {
+          "rate": 0.7778,
+          "trajectories": 9
+        },
+        "medium": {
+          "rate": 1.0,
+          "trajectories": 9
+        },
+        "simple": {
+          "rate": 1.0,
+          "trajectories": 9
+        }
+      },
+      "format": {
+        "a4_portrait": {
+          "rate": 0.8889,
+          "trajectories": 9
+        },
+        "square": {
+          "rate": 1.0,
+          "trajectories": 9
+        },
+        "us_letter_portrait": {
+          "rate": 0.8889,
+          "trajectories": 9
+        }
+      },
+      "subject": {
+        "animals": {
+          "rate": 1.0,
+          "trajectories": 4
+        },
+        "fantasy": {
+          "rate": 1.0,
+          "trajectories": 5
+        },
+        "food": {
+          "rate": 1.0,
+          "trajectories": 3
+        },
+        "holidays": {
+          "rate": 1.0,
+          "trajectories": 4
+        },
+        "nature": {
+          "rate": 1.0,
+          "trajectories": 3
+        },
+        "patterns": {
+          "rate": 0.5,
+          "trajectories": 4
+        },
+        "vehicles": {
+          "rate": 1.0,
+          "trajectories": 4
+        }
+      }
+    }
+  },
+  "pass_rate": 0.9703,
+  "latency_s": {
+    "p50": 5.69,
+    "p90": 11.72,
+    "p99": 14.01,
+    "mean": 6.8
+  },
+  "wall_s": 193.3,
+  "goodput_images_per_hour": 1825.3,
+  "images_per_minute": 31.35,
+  "dataset_coverage": {
+    "scored": 101,
+    "available": 101,
+    "fraction": 1.0
+  },
+  "cost_per_acceptable_image_usd": 0.00219
+}

@@ -1,0 +1,1620 @@
+{
+  "steps": [
+    {
+      "id": "coloring_book-00-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a snowman in a winter village. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-00-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a Halloween pumpkin patch. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-00-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): an Easter basket with eggs. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-00-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a decorated Christmas tree with presents. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-01-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a friendly dragon guarding a castle. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-01",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-01-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a mermaid on a rock. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-01",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-01-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a wizard's tower with floating books. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-01",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-01-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a fairy house in a mushroom. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-01",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-02-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a tropical beach. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-02",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-02-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a mountain lake with pine trees. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-02",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-02-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a treehouse in an oak tree. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-02",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-02-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a garden full of sunflowers and butterflies. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-02",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-03-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a fox sitting in a meadow. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-03",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-03-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): an owl on a branch under the moon. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-03",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-03-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a horse in a barnyard. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-03",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-03-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): two kittens playing with a ball of yarn. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-03",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-04-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a hot air balloon over hills. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-04",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-04-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a fire truck parked by a station. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-04",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-04-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a tractor on a farm. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-04",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-04-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a rocket launching from a pad. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-04",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-05-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a fruit basket with a smiling pineapple. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-05",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-05-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a pizza with toppings. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-05",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-05-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a cupcake shop window. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-05",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-06-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a rocket launching from a pad. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-06",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-06-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a hot air balloon over hills. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-06",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-06-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a tractor on a farm. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-06",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-06-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a fire truck parked by a station. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-06",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-07-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a paisley pattern. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-07",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-07-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a geometric tile pattern. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-07",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-07-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a symmetrical mandala with floral motifs. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-07",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-08-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a garden full of sunflowers and butterflies. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-08",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-08-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a tropical beach. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-08",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-08-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a mountain lake with pine trees. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-08",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-08-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a treehouse in an oak tree. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-08",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-09-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a friendly dragon guarding a castle. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-09",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-09-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a wizard's tower with floating books. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-09",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-09-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a mermaid on a rock. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-09",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-09-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a unicorn in an enchanted forest. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-09",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-10-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): two kittens playing with a ball of yarn. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-10",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-10-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a horse in a barnyard. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-10",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-10-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a sea turtle swimming over coral. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-10",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-10-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a fox sitting in a meadow. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-10",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-11-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a cupcake shop window. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-11",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-11-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a pizza with toppings. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-11",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-11-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a fruit basket with a smiling pineapple. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-11",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-12-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): an Easter basket with eggs. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-12",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-12-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a decorated Christmas tree with presents. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-12",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-12-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a Halloween pumpkin patch. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-12",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-12-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a snowman in a winter village. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-12",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-13-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a symmetrical mandala with floral motifs. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-13",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-13-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a paisley pattern. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-13",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-13-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a geometric tile pattern. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-13",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-14-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a mermaid on a rock. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-14",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-14-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a friendly dragon guarding a castle. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-14",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-14-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a wizard's tower with floating books. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-14",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-14-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a fairy house in a mushroom. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-14",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-15-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a garden full of sunflowers and butterflies. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-15",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-15-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a tropical beach. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-15",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-15-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a treehouse in an oak tree. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-15",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-15-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a mountain lake with pine trees. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-15",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "nature",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-16-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a hot air balloon over hills. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-16",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-16-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a rocket launching from a pad. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-16",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-16-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a steam train crossing a bridge. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-16",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-16-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a fire truck parked by a station. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-16",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-17-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a pizza with toppings. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-17",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-17-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a fruit basket with a smiling pineapple. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-17",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-17-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a cupcake shop window. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-17",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "food",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-18-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a horse in a barnyard. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-18",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-18-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): an elephant family at a watering hole. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-18",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-18-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a fox sitting in a meadow. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-18",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-18-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a sea turtle swimming over coral. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-18",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-19-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a Halloween pumpkin patch. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-19",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-19-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a decorated Christmas tree with presents. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-19",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-19-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a snowman in a winter village. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-19",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-19-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): an Easter basket with eggs. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-19",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-20-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a symmetrical mandala with floral motifs. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-20",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-20-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a paisley pattern. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-20",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-20-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a geometric tile pattern. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-20",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "us_letter_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-21-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a rocket launching from a pad. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-21",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-21-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a hot air balloon over hills. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-21",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-21-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a fire truck parked by a station. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-21",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-21-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a tractor on a farm. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-21",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "vehicles",
+        "format": "a4_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-22-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): an owl on a branch under the moon. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-22",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-22-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a horse in a barnyard. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-22",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-22-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): an elephant family at a watering hole. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-22",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-22-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a sea turtle swimming over coral. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-22",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "animals",
+        "format": "a4_portrait",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-23-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a paisley pattern. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-23",
+        "step": 1,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-23-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a geometric tile pattern. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-23",
+        "step": 2,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-23-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a symmetrical mandala with floral motifs. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: A4 portrait, print-ready.",
+      "width": 768,
+      "height": 1088,
+      "target_aspect": 0.7070707070707071,
+      "meta": {
+        "task": "coloring_book-23",
+        "step": 3,
+        "task_steps": 3,
+        "subject": "patterns",
+        "format": "a4_portrait",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-24-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a friendly dragon guarding a castle. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-24",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-24-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a wizard's tower with floating books. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-24",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-24-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a mermaid on a rock. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-24",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-24-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a unicorn in an enchanted forest. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-24",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-25-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): an Easter basket with eggs. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-25",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-25-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a snowman in a winter village. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-25",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-25-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a decorated Christmas tree with presents. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-25",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-25-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for children (ages 5-9): a Halloween pumpkin patch. Clean medium-weight outlines, clear shapes with some detail, friendly cartoon style. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-25",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "square",
+        "complexity": "medium"
+      }
+    },
+    {
+      "id": "coloring_book-26-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a mermaid on a rock. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-26",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-26-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a fairy house in a mushroom. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-26",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-26-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a unicorn in an enchanted forest. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-26",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    },
+    {
+      "id": "coloring_book-26-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for adults: a friendly dragon guarding a castle. Fine, intricate line work with many small enclosed areas and decorative detail. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: square 1:1, print-ready.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "coloring_book-26",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "fantasy",
+        "format": "square",
+        "complexity": "detailed"
+      }
+    }
+  ]
+}

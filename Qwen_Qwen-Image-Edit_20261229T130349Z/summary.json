@@ -1,0 +1,89 @@
+{
+  "model": "Qwen/Qwen-Image-Edit",
+  "timestamp": "2026-12-29T13:12:30.811139+00:00",
+  "instance_seed": 0,
+  "num_inference_steps": 50,
+  "guidance_scale": null,
+  "image_seed": 42,
+  "gen_param": {
+    "true_cfg_scale": "4.0",
+    "negative_prompt": " "
+  },
+  "concurrency": 4,
+  "subtypes": {
+    "photo_edit": {
+      "steps": 15,
+      "request_errors": 0,
+      "pass_rate": 1.0,
+      "checks_pass_rate": 1.0,
+      "prompt_sensitivity": {
+        "images": 15,
+        "distinct_images": 15,
+        "distinct_ratio": 1.0,
+        "largest_cluster_share": 0.0667,
+        "degenerate": false
+      },
+      "check_rates": {
+        "aspect_ratio": 1.0,
+        "edit_applied": 1.0
+      },
+      "blame": {},
+      "pass_rate_by": {
+        "edit": {
+          "add_object": 1.0,
+          "background": 1.0,
+          "relight": 1.0
+        },
+        "product": {
+          "beach_ball": 1.0,
+          "bottle": 1.0,
+          "gift_box": 1.0,
+          "mug": 1.0,
+          "vase": 1.0
+        },
+        "task": {
+          "product_edit-00": 1.0,
+          "product_edit-01": 1.0,
+          "product_edit-02": 1.0,
+          "product_edit-03": 1.0,
+          "product_edit-04": 1.0
+        }
+      },
+      "keep_similarity": {
+        "median": 0.73,
+        "p10": 0.0,
+        "n": 15
+      }
+    }
+  },
+  "agent_tasks": {
+    "tasks": 5,
+    "partial_tasks": 0,
+    "task_success_rate": 1.0,
+    "task_success_95ci": [
+      0.5655,
+      1.0
+    ],
+    "images_per_task": {
+      "median": 3,
+      "max": 3
+    },
+    "first_failing_step": {},
+    "success_by": {}
+  },
+  "pass_rate": 1.0,
+  "latency_s": {
+    "p50": 133.77,
+    "p90": 136.9,
+    "p99": 140.3,
+    "mean": 109.24
+  },
+  "wall_s": 521.1,
+  "goodput_images_per_hour": 103.6,
+  "dataset_coverage": {
+    "scored": 15,
+    "available": 15,
+    "fraction": 1.0
+  },
+  "cost_per_acceptable_image_usd": 0.0193
+}

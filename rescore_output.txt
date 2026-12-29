@@ -1,0 +1,3 @@
+MiniMaxAI_MiniMax-H3-Image_20261229T152447Z: verdicts match 101/101; accepted 0.970 (recorded 0.9703)
+MiniMaxAI_MiniMax-H3-Image_20261229T152802Z: verdicts match 102/102; accepted 1.000 (recorded 1.0); preserved median 0.98 (recorded 0.98)
+Qwen_Qwen-Image-Edit_20261229T153213Z: verdicts match 102/102; accepted 1.000 (recorded 1.0); preserved median 0.78 (recorded 0.78)

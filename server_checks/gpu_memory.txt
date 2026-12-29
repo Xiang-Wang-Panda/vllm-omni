@@ -1,0 +1,4 @@
+MiniMax-H3-Image coloring 15:24:46-15:28:00Z GPU1: peak 64339 MiB (62.8 GiB), min 64339  GPU2: peak 64337 MiB (62.8 GiB), min 64337
+MiniMax-H3-Image edit     15:28:00-15:32:12Z GPU1: peak 64339 MiB (62.8 GiB), min 64339  GPU2: peak 64337 MiB (62.8 GiB), min 64337
+Qwen-Image-Edit 4-GPU     15:32:12-15:54:31Z GPU4: peak 63517 MiB (62.0 GiB), min 63517  GPU5: peak 63517 MiB (62.0 GiB), min 63517  GPU6: peak 63517 MiB (62.0 GiB), min 63517  GPU7: peak 63517 MiB (62.0 GiB), min 63517
+29216 samples, nvidia-smi memory.used every 0.5 s; node clock is UTC-8

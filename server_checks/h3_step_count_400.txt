@@ -1,0 +1,4 @@
+$ curl -s http://<host>:18410/v1/images/generations -H 'Content-Type: application/json' -d '{"model":"MiniMaxAI/MiniMax-H3-Image","prompt":"a red mug","size":"512x512","num_inference_steps":20}'
+# 2026-12-29T14:47:10Z
+{"error":{"message":"this MiniMax-H3-Image PDD release has 6 fused output heads, so num_inference_steps must be 6 or omitted, got 20","type":"Bad Request","param":null,"code":400}}
+HTTP 400

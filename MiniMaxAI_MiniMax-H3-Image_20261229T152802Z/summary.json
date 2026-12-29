@@ -1,0 +1,115 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3-Image",
+  "timestamp": "2026-12-29T15:32:12.320039+00:00",
+  "instance_seed": 0,
+  "num_inference_steps": 6,
+  "guidance_scale": null,
+  "image_seed": 42,
+  "gen_param": {},
+  "concurrency": 4,
+  "datasets": [
+    "photo_edit"
+  ],
+  "budget": null,
+  "num_gpus": 2,
+  "gpu_hour_price": 2.0,
+  "benchmark_revision": "1d4569a26ed0f2041661114c242e73a25c85362e",
+  "subtypes": {
+    "photo_edit": {
+      "steps": 102,
+      "request_errors": 0,
+      "pass_rate": 1.0,
+      "checks_pass_rate": 1.0,
+      "prompt_sensitivity": {
+        "images": 102,
+        "distinct_images": 102,
+        "distinct_ratio": 1.0,
+        "largest_cluster_share": 0.0098,
+        "degenerate": false
+      },
+      "check_rates": {
+        "aspect_ratio": 1.0,
+        "edit_applied": 1.0
+      },
+      "blame": {},
+      "pass_rate_by": {
+        "edit": {
+          "add_object": 1.0,
+          "background": 1.0,
+          "relight": 1.0
+        },
+        "product": {
+          "beach_ball": 1.0,
+          "bottle": 1.0,
+          "gift_box": 1.0,
+          "mug": 1.0,
+          "potted_plant": 1.0,
+          "vase": 1.0
+        }
+      },
+      "keep_similarity": {
+        "median": 0.98,
+        "p10": 0.95,
+        "n": 102
+      }
+    }
+  },
+  "agent_tasks": {
+    "tasks": 34,
+    "partial_tasks": 0,
+    "task_success_rate": 1.0,
+    "task_success_95ci": [
+      0.8985,
+      1.0
+    ],
+    "images_per_task": {
+      "median": 3,
+      "max": 3
+    },
+    "first_failing_step": {},
+    "success_by": {
+      "product": {
+        "beach_ball": {
+          "rate": 1.0,
+          "trajectories": 6
+        },
+        "bottle": {
+          "rate": 1.0,
+          "trajectories": 5
+        },
+        "gift_box": {
+          "rate": 1.0,
+          "trajectories": 6
+        },
+        "mug": {
+          "rate": 1.0,
+          "trajectories": 6
+        },
+        "potted_plant": {
+          "rate": 1.0,
+          "trajectories": 5
+        },
+        "vase": {
+          "rate": 1.0,
+          "trajectories": 6
+        }
+      }
+    }
+  },
+  "pass_rate": 1.0,
+  "latency_s": {
+    "p50": 8.23,
+    "p90": 14.38,
+    "p99": 16.07,
+    "mean": 9.18
+  },
+  "wall_s": 250.0,
+  "goodput_images_per_hour": 1469.0,
+  "images_per_minute": 24.48,
+  "dataset_coverage": {
+    "scored": 102,
+    "available": 102,
+    "fraction": 1.0
+  },
+  "cost_per_acceptable_image_usd": 0.00272
+}

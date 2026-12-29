@@ -1,0 +1,17 @@
+20261229T042057Z coloring_page-003      detailed failed in run: enough_regions failed at head: -              regions 232 (need 25), with 1px dilation 922
+20261229T042057Z coloring_page-018      detailed failed in run: enough_regions failed at head: enough_regions regions   8 (need 25), with 1px dilation 171
+20261229T042057Z coloring_page-027      simple   failed in run: no_solid_fill  failed at head: -              regions   7 (need 5), with 1px dilation 7
+20261229T042057Z coloring_page-029      detailed failed in run: enough_regions failed at head: enough_regions regions   8 (need 25), with 1px dilation 171
+20261229T042057Z coloring_page-036      simple   failed in run: no_solid_fill  failed at head: -              regions   8 (need 5), with 1px dilation 8
+20261229T042057Z coloring_page-041      detailed failed in run: enough_regions failed at head: enough_regions regions  20 (need 25), with 1px dilation 470
+20261229T042057Z coloring_page-057      detailed failed in run: enough_regions failed at head: enough_regions regions  20 (need 25), with 1px dilation 470
+20261229T042057Z coloring_page-062      detailed failed in run: enough_regions failed at head: enough_regions regions   1 (need 25), with 1px dilation 321
+20261229T042057Z coloring_page-065      detailed failed in run: enough_regions failed at head: -              regions  78 (need 25), with 1px dilation 126
+20261229T042057Z coloring_page-072      simple   failed in run: no_solid_fill  failed at head: -              regions   7 (need 5), with 1px dilation 7
+20261229T042057Z coloring_page-078      simple   failed in run: no_solid_fill  failed at head: -              regions  11 (need 5), with 1px dilation 11
+20261229T042057Z coloring_page-084      simple   failed in run: no_solid_fill  failed at head: -              regions  21 (need 5), with 1px dilation 21
+20261229T042057Z coloring_page-089      detailed failed in run: enough_regions failed at head: -              regions  99 (need 25), with 1px dilation 216
+20261229T042057Z coloring_page-095      detailed failed in run: enough_regions failed at head: -              regions  64 (need 25), with 1px dilation 276
+20261229T152447Z coloring_book-20-p2    detailed failed in run: enough_regions failed at head: enough_regions regions   8 (need 25), with 1px dilation 171
+20261229T152447Z coloring_book-23-p1    detailed failed in run: enough_regions failed at head: enough_regions regions   2 (need 25), with 1px dilation 602
+20261229T152447Z coloring_book-23-p3    detailed failed in run: enough_regions failed at head: enough_regions regions  20 (need 25), with 1px dilation 470

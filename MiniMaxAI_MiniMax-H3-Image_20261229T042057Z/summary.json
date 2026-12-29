@@ -1,0 +1,85 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3-Image",
+  "timestamp": "2026-12-29T04:24:04.209324+00:00",
+  "instance_seed": 0,
+  "num_inference_steps": 6,
+  "guidance_scale": null,
+  "image_seed": 42,
+  "gen_param": {},
+  "concurrency": 4,
+  "subtypes": {
+    "coloring_page": {
+      "steps": 100,
+      "request_errors": 0,
+      "pass_rate": 0.86,
+      "checks_pass_rate": 0.86,
+      "prompt_sensitivity": {
+        "images": 100,
+        "distinct_images": 82,
+        "distinct_ratio": 0.82,
+        "largest_cluster_share": 0.05,
+        "degenerate": false
+      },
+      "check_rates": {
+        "aspect_ratio": 1.0,
+        "enough_regions": 0.91,
+        "ink_amount": 1.0,
+        "no_color": 1.0,
+        "no_shading": 1.0,
+        "no_solid_fill": 0.95
+      },
+      "blame": {
+        "enough_regions": {
+          "images": 0.09,
+          "trajectories_lost": 0
+        },
+        "no_solid_fill": {
+          "images": 0.05,
+          "trajectories_lost": 0
+        }
+      },
+      "pass_rate_by": {
+        "audience": {
+          "adult": 0.7568,
+          "kids": 1.0,
+          "toddler": 0.8333
+        },
+        "complexity": {
+          "detailed": 0.7568,
+          "medium": 1.0,
+          "simple": 0.8333
+        },
+        "format": {
+          "a4_portrait": 0.8485,
+          "square": 0.9091,
+          "us_letter_portrait": 0.8235
+        },
+        "subject": {
+          "animals": 0.9375,
+          "fantasy": 1.0,
+          "food": 0.7692,
+          "holidays": 0.9,
+          "nature": 0.8571,
+          "patterns": 0.625,
+          "vehicles": 0.9412
+        }
+      }
+    }
+  },
+  "agent_tasks": null,
+  "pass_rate": 0.86,
+  "latency_s": {
+    "p50": 6.54,
+    "p90": 10.83,
+    "p99": 12.39,
+    "mean": 7.1
+  },
+  "wall_s": 186.9,
+  "goodput_images_per_hour": 1656.4,
+  "dataset_coverage": {
+    "scored": 100,
+    "available": 100,
+    "fraction": 1.0
+  },
+  "cost_per_acceptable_image_usd": 0.00241
+}

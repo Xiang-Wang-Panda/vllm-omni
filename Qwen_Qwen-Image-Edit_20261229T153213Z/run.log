@@ -1,0 +1,49 @@
+[agentic] 34 trajectories, 102 steps from built-in sample 'photo_edit', categories: photo_edit
+[agentic] 34 trajectories, 102 steps (a trajectory is delivered only if every step passes)
+[agentic] splitting the report by: product
+[agentic]   not edit: 0 values across 0 whole trajectories, so delivery cannot be split by it
+[agentic]   not task: names the trajectory rather than grouping it
+[agentic] 10/34 trajectories, 30 images passed
+[agentic] 20/34 trajectories, 60 images passed
+[agentic] 30/34 trajectories, 90 images passed
+[agentic] 34/34 trajectories, 102 images passed
+──────────────────────────────────────────────────────────────
+  Qwen/Qwen-Image-Edit  ·  50 steps  ·  concurrency 4
+  negative_prompt=   true_cfg_scale=4.0
+──────────────────────────────────────────────────────────────
+  AGENT TASKS   100.0% delivered   [90%–100%]   34 trajectories
+                median 3 images each, longest 3
+
+  trajectories delivered by product
+      beach_ball            100%   of 6
+      bottle                100%   of 5
+      gift_box              100%   of 6
+      mug                   100%   of 6
+      potted_plant          100%   of 5
+      vase                  100%   of 6
+
+  images        100.0% accepted
+  latency       p50 52.24s   p90 56.52s   p99 59.57s   (incl. queueing, concurrency 4)
+  throughput    4.57 images/min
+  preserved     median 0.78  p10 0.0  (photo_edit, measured, not gated)
+  cost          $0.02915 per accepted image
+  coverage      102/102 of the dataset (100%)
+
+  images by edit
+      add_object          100% accepted
+      background          100% accepted
+      relight             100% accepted
+
+  images by product
+      beach_ball          100% accepted
+      bottle              100% accepted
+      gift_box            100% accepted
+      mug                 100% accepted
+      potted_plant        100% accepted
+      vase                100% accepted
+
+  note          structural checks only: they say an image is usable of its
+                kind, not that it is the image the request described
+
+  outputs/agentic_bench/Qwen_Qwen-Image-Edit_20261229T153213Z
+──────────────────────────────────────────────────────────────

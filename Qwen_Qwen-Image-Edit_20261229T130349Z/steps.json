@@ -1,0 +1,349 @@
+{
+  "steps": [
+    {
+      "id": "product_edit-00-e1",
+      "subtype": "photo_edit",
+      "prompt": "Replace the plain background so the red ceramic mug is standing on a tidy desk in a modern office, with a laptop and a lamp out of focus in the background. Draw the new background in the same flat illustration style as the red ceramic mug. Keep the red ceramic mug itself exactly as it is: same flat colours, pattern, shape, size and position in the frame, with no added shading. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-00",
+        "step": 1,
+        "task_steps": 3,
+        "product": "mug",
+        "edit": "background",
+        "keep_box": [
+          0.37,
+          0.39,
+          0.67,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
+        "source_image": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/mug-red-1024x1024-a09d9b4324.png"
+      }
+    },
+    {
+      "id": "product_edit-00-e2",
+      "subtype": "photo_edit",
+      "prompt": "Add a lit white candle in a glass holder on the left side of the image, next to the red ceramic mug but not touching or covering it, drawn in the same flat illustration style. Do not change the red ceramic mug or move it; keep the rest of the scene as it is. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-00",
+        "step": 2,
+        "task_steps": 3,
+        "product": "mug",
+        "edit": "add_object",
+        "keep_box": [
+          0.37,
+          0.39,
+          0.67,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
+        "source_from_step": 1
+      }
+    },
+    {
+      "id": "product_edit-00-e3",
+      "subtype": "photo_edit",
+      "prompt": "Change the time of day of the background to warm late afternoon, with an orange sky and long shadows, by changing the background colours only. Keep the composition, the red ceramic mug and every other object in exactly the same place, shape and flat illustration style; do not add shading to the red ceramic mug. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-00",
+        "step": 3,
+        "task_steps": 3,
+        "product": "mug",
+        "edit": "relight",
+        "keep_box": [
+          0.37,
+          0.39,
+          0.67,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
+        "source_from_step": 2
+      }
+    },
+    {
+      "id": "product_edit-01-e1",
+      "subtype": "photo_edit",
+      "prompt": "Replace the plain background so the blue gift box with a white ribbon is standing on a wooden kitchen table beside a sunny window, with a softly blurred kitchen behind it. Draw the new background in the same flat illustration style as the blue gift box with a white ribbon. Keep the blue gift box with a white ribbon itself exactly as it is: same flat colours, pattern, shape, size and position in the frame, with no added shading. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-01",
+        "step": 1,
+        "task_steps": 3,
+        "product": "gift_box",
+        "edit": "background",
+        "keep_box": [
+          0.33,
+          0.31,
+          0.67,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
+        "source_image": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/gift_box-blue-1024x1024-bd4a2d8677.png"
+      }
+    },
+    {
+      "id": "product_edit-01-e2",
+      "subtype": "photo_edit",
+      "prompt": "Add a pair of sunglasses on the left side of the image, next to the blue gift box with a white ribbon but not touching or covering it, drawn in the same flat illustration style. Do not change the blue gift box with a white ribbon or move it; keep the rest of the scene as it is. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-01",
+        "step": 2,
+        "task_steps": 3,
+        "product": "gift_box",
+        "edit": "add_object",
+        "keep_box": [
+          0.33,
+          0.31,
+          0.67,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
+        "source_from_step": 1
+      }
+    },
+    {
+      "id": "product_edit-01-e3",
+      "subtype": "photo_edit",
+      "prompt": "Change the time of day of the background to a cool overcast day, with grey-blue tones, by changing the background colours only. Keep the composition, the blue gift box with a white ribbon and every other object in exactly the same place, shape and flat illustration style; do not add shading to the blue gift box with a white ribbon. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-01",
+        "step": 3,
+        "task_steps": 3,
+        "product": "gift_box",
+        "edit": "relight",
+        "keep_box": [
+          0.33,
+          0.31,
+          0.67,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
+        "source_from_step": 2
+      }
+    },
+    {
+      "id": "product_edit-02-e1",
+      "subtype": "photo_edit",
+      "prompt": "Replace the plain background so the yellow vase is standing on a sandy beach at sunset, with gentle waves in the distance. Draw the new background in the same flat illustration style as the yellow vase. Keep the yellow vase itself exactly as it is: same flat colours, pattern, shape, size and position in the frame, with no added shading. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-02",
+        "step": 1,
+        "task_steps": 3,
+        "product": "vase",
+        "edit": "background",
+        "keep_box": [
+          0.37,
+          0.31,
+          0.63,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/vase-yellow-1024x1024-mask-335f29fe0e.png",
+        "source_image": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/vase-yellow-1024x1024-4102e26c91.png"
+      }
+    },
+    {
+      "id": "product_edit-02-e2",
+      "subtype": "photo_edit",
+      "prompt": "Add a lit white candle in a glass holder on the left side of the image, next to the yellow vase but not touching or covering it, drawn in the same flat illustration style. Do not change the yellow vase or move it; keep the rest of the scene as it is. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-02",
+        "step": 2,
+        "task_steps": 3,
+        "product": "vase",
+        "edit": "add_object",
+        "keep_box": [
+          0.37,
+          0.31,
+          0.63,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/vase-yellow-1024x1024-mask-335f29fe0e.png",
+        "source_from_step": 1
+      }
+    },
+    {
+      "id": "product_edit-02-e3",
+      "subtype": "photo_edit",
+      "prompt": "Change the time of day of the background to dusk, with a pink and purple sky, by changing the background colours only. Keep the composition, the yellow vase and every other object in exactly the same place, shape and flat illustration style; do not add shading to the yellow vase. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-02",
+        "step": 3,
+        "task_steps": 3,
+        "product": "vase",
+        "edit": "relight",
+        "keep_box": [
+          0.37,
+          0.31,
+          0.63,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/vase-yellow-1024x1024-mask-335f29fe0e.png",
+        "source_from_step": 2
+      }
+    },
+    {
+      "id": "product_edit-03-e1",
+      "subtype": "photo_edit",
+      "prompt": "Replace the plain background so the green-and-white beach ball is standing on a tidy desk in a modern office, with a laptop and a lamp out of focus in the background. Draw the new background in the same flat illustration style as the green-and-white beach ball. Keep the green-and-white beach ball itself exactly as it is: same flat colours, pattern, shape, size and position in the frame, with no added shading. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-03",
+        "step": 1,
+        "task_steps": 3,
+        "product": "beach_ball",
+        "edit": "background",
+        "keep_box": [
+          0.35,
+          0.43,
+          0.65,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/beach_ball-green-1024x1024-mask-912358ff44.png",
+        "source_image": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/beach_ball-green-1024x1024-acf49dd419.png"
+      }
+    },
+    {
+      "id": "product_edit-03-e2",
+      "subtype": "photo_edit",
+      "prompt": "Add a pair of sunglasses on the left side of the image, next to the green-and-white beach ball but not touching or covering it, drawn in the same flat illustration style. Do not change the green-and-white beach ball or move it; keep the rest of the scene as it is. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-03",
+        "step": 2,
+        "task_steps": 3,
+        "product": "beach_ball",
+        "edit": "add_object",
+        "keep_box": [
+          0.35,
+          0.43,
+          0.65,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/beach_ball-green-1024x1024-mask-912358ff44.png",
+        "source_from_step": 1
+      }
+    },
+    {
+      "id": "product_edit-03-e3",
+      "subtype": "photo_edit",
+      "prompt": "Change the time of day of the background to warm late afternoon, with an orange sky and long shadows, by changing the background colours only. Keep the composition, the green-and-white beach ball and every other object in exactly the same place, shape and flat illustration style; do not add shading to the green-and-white beach ball. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-03",
+        "step": 3,
+        "task_steps": 3,
+        "product": "beach_ball",
+        "edit": "relight",
+        "keep_box": [
+          0.35,
+          0.43,
+          0.65,
+          0.73
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/beach_ball-green-1024x1024-mask-912358ff44.png",
+        "source_from_step": 2
+      }
+    },
+    {
+      "id": "product_edit-04-e1",
+      "subtype": "photo_edit",
+      "prompt": "Replace the plain background so the orange bottle with a white label is standing on a tidy desk in a modern office, with a laptop and a lamp out of focus in the background. Draw the new background in the same flat illustration style as the orange bottle with a white label. Keep the orange bottle with a white label itself exactly as it is: same flat colours, pattern, shape, size and position in the frame, with no added shading. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-04",
+        "step": 1,
+        "task_steps": 3,
+        "product": "bottle",
+        "edit": "background",
+        "keep_box": [
+          0.42,
+          0.28,
+          0.58,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/bottle-orange-1024x1024-mask-d66262f152.png",
+        "source_image": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/bottle-orange-1024x1024-5cd701a837.png"
+      }
+    },
+    {
+      "id": "product_edit-04-e2",
+      "subtype": "photo_edit",
+      "prompt": "Add a pair of sunglasses on the left side of the image, next to the orange bottle with a white label but not touching or covering it, drawn in the same flat illustration style. Do not change the orange bottle with a white label or move it; keep the rest of the scene as it is. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-04",
+        "step": 2,
+        "task_steps": 3,
+        "product": "bottle",
+        "edit": "add_object",
+        "keep_box": [
+          0.42,
+          0.28,
+          0.58,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/bottle-orange-1024x1024-mask-d66262f152.png",
+        "source_from_step": 1
+      }
+    },
+    {
+      "id": "product_edit-04-e3",
+      "subtype": "photo_edit",
+      "prompt": "Change the time of day of the background to a cool overcast day, with grey-blue tones, by changing the background colours only. Keep the composition, the orange bottle with a white label and every other object in exactly the same place, shape and flat illustration style; do not add shading to the orange bottle with a white label. No text, no watermark.",
+      "width": 1024,
+      "height": 1024,
+      "target_aspect": 1.0,
+      "meta": {
+        "task": "product_edit-04",
+        "step": 3,
+        "task_steps": 3,
+        "product": "bottle",
+        "edit": "relight",
+        "keep_box": [
+          0.42,
+          0.28,
+          0.58,
+          0.75
+        ],
+        "keep_mask": "/var/folders/js/t03j6sk17nl_v264m00wqktc0000gn/T/vllm_omni_agentic_sources/bottle-orange-1024x1024-mask-d66262f152.png",
+        "source_from_step": 2
+      }
+    }
+  ]
+}

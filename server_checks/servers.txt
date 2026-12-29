@@ -1,0 +1,104 @@
+# captured 2026-12-29T16:08:50Z on the benchmark node
+
+## container agentic-h3
+image: vllm/vllm-omni:minimax-h3-image
+gpus: [{"Driver":"","Count":0,"DeviceIDs":["1","2"],"Capabilities":[["gpu"]],"Options":{}}]
+command: vllm serve /home/user/h3img/model --omni --served-model-name MiniMaxAI/MiniMax-H3-Image --num-gpus 2 --tensor-parallel-size 2 --usp 1 --text-encoder-tp-size 2 --host 0.0.0.0 --port 18410
+versions: vllm 0.33.0 | vllm-omni 0.1.dev4171+gc958c8f5f | torch 2.14.0+cu130 | cuda 13.0
+
+## container qwen-img-edit-par
+image: vllm/vllm-omni:minimax-h3-image
+gpus: [{"Driver":"","Count":0,"DeviceIDs":["4","5","6","7"],"Capabilities":[["gpu"]],"Options":{}}]
+command: vllm serve /root/.cache/huggingface/hub/models--Qwen--Qwen-Image-Edit/snapshots/ac7f9318f633fc4b5778c59367c8128225f1e3de --omni --model-class-name QwenImageEditPipeline --served-model-name Qwen/Qwen-Image-Edit --num-gpus 4 --cfg-parallel-size 2 --ulysses-degree 2 --host 0.0.0.0 --port 18412
+versions: vllm 0.33.0 | vllm-omni 0.1.dev4171+gc958c8f5f | torch 2.14.0+cu130 | cuda 13.0
+
+## GPU
+index, name, driver_version, memory.total [MiB]
+0, NVIDIA H100 80GB HBM3, 580.178.04, 81559 MiB
+1, NVIDIA H100 80GB HBM3, 580.178.04, 81559 MiB
+2, NVIDIA H100 80GB HBM3, 580.178.04, 81559 MiB
+3, NVIDIA H100 80GB HBM3, 580.178.04, 81559 MiB
+4, NVIDIA H100 80GB HBM3, 580.178.04, 81559 MiB
+5, NVIDIA H100 80GB HBM3, 580.178.04, 81559 MiB
+6, NVIDIA H100 80GB HBM3, 580.178.04, 81559 MiB
+7, NVIDIA H100 80GB HBM3, 580.178.04, 81559 MiB
+
+## container qwen-img-edit (1 GPU, used for gpu_count_check/1gpu)
+image: vllm/vllm-omni:minimax-h3-image
+gpus: [{"Driver":"","Count":0,"DeviceIDs":["3"],"Capabilities":[["gpu"]],"Options":{}}]
+command: vllm serve /root/.cache/huggingface/hub/models--Qwen--Qwen-Image-Edit/snapshots/ac7f9318f633fc4b5778c59367c8128225f1e3de --omni --model-class-name QwenImageEditPipeline --served-model-name Qwen/Qwen-Image-Edit --num-gpus 1 --tensor-parallel-size 1 --host 0.0.0.0 --port 18411
+versions: vllm 0.33.0 | vllm-omni 0.1.dev4171+gc958c8f5f | torch 2.14.0+cu130 | cuda 13.0
+
+## MiniMax-H3-Image checkpoint fingerprint (/home/user/h3img/model, served by agentic-h3)
+708c366fb46129955323acaf69f95fb6a611a9bfaa94f876fc7cc926a8d79b6e  ./model_index.json
+config files:
+8666560c55a0c8b0340eb1b654820c5dbfbab2c4f5b0cf1d6f3953d10e745993  ./examples/request.t2i.json
+708c366fb46129955323acaf69f95fb6a611a9bfaa94f876fc7cc926a8d79b6e  ./model_index.json
+460c2698fb6258f134b21a5c5077b9aff7c72686da2b07d1fdfcd1227b05156f  ./modular_model_index.json
+cbc0cf1fbb7a7f9525987db453c1bf8218b95ebc686c9c5b74cbb5bbc4852e0b  ./pdd_config.json
+5c72a170d2a4a1a3bc5adad2e689ae28138a9700e5b8c96c0266331e86c0acce  ./processor/chat_template.json
+27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516  ./processor/preprocessor_config.json
+a07e942ac874baa13758de8d1fbdb186683cc03416b5589e1b6671c6b3057c68  ./processor/tokenizer_config.json
+a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7  ./processor/tokenizer.json
+7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13  ./processor/video_preprocessor_config.json
+ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  ./processor/vocab.json
+ce1792ea34cef021fec782abf9f45125f6bf0438f7c424e567ce28b246ad0a08  ./scheduler/scheduler_config.json
+5c72a170d2a4a1a3bc5adad2e689ae28138a9700e5b8c96c0266331e86c0acce  ./text_encoder/chat_template.json
+d2dd0c60d01b9e195d9447c52da61c7302d28828524914c044d9c6e1b81d0427  ./text_encoder/config.json
+06c952c569285870b811989b794b9766493e280fb77fbcb957fc4e5fcf25403a  ./text_encoder/model.safetensors.index.json
+27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516  ./text_encoder/preprocessor_config.json
+a07e942ac874baa13758de8d1fbdb186683cc03416b5589e1b6671c6b3057c68  ./text_encoder/tokenizer_config.json
+a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7  ./text_encoder/tokenizer.json
+7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13  ./text_encoder/video_preprocessor_config.json
+ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  ./text_encoder/vocab.json
+a07e942ac874baa13758de8d1fbdb186683cc03416b5589e1b6671c6b3057c68  ./tokenizer/tokenizer_config.json
+a5d85b6dcc535e6b93115a9ef287e6132fdbf30270da6218194ba742261173c7  ./tokenizer/tokenizer.json
+ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910  ./tokenizer/vocab.json
+67ceb1d7752942ee984405c26c1187ff58c073b698839ea0ca289e34b8dc61a9  ./transformer/config.json
+f8a1f3f87e708d0d4268d7c1abd040a7af9f2b7c435827f14e0a2d6fc260bcf9  ./transformer_diffusers/config.json
+9617854370f06cbc5d35f01c9ec540c32479464c17de0756c2aac537926d94f9  ./transformer_diffusers/diffusion_pytorch_model.safetensors.index.json
+067f163d406bc30980a618e87318c2de1dc4bfa6fcbc26c420988c77074467fb  ./transformer/model.safetensors.index.json
+7fcc21bec549804ff0a04d8246e7f90e679d4f8d4b0a27a252bbd18c30e3e4bb  ./vae/config.json
+6d809326cc9a46763e810777d71d2fdddbd5df820d5644e8fe778ea97d9913a4  ./vae_diffusers/config.json
+weight files (size bytes, path):
+12388808 ./pdd_fused_heads.safetensors
+4932328944 ./text_encoder/model-00001-of-00014.safetensors
+4875990528 ./text_encoder/model-00002-of-00014.safetensors
+4875990552 ./text_encoder/model-00003-of-00014.safetensors
+4875990584 ./text_encoder/model-00004-of-00014.safetensors
+4875990584 ./text_encoder/model-00005-of-00014.safetensors
+4875990584 ./text_encoder/model-00006-of-00014.safetensors
+4875990584 ./text_encoder/model-00007-of-00014.safetensors
+4875990584 ./text_encoder/model-00008-of-00014.safetensors
+4875990584 ./text_encoder/model-00009-of-00014.safetensors
+4875990584 ./text_encoder/model-00010-of-00014.safetensors
+4875990584 ./text_encoder/model-00011-of-00014.safetensors
+4875990584 ./text_encoder/model-00012-of-00014.safetensors
+4875990584 ./text_encoder/model-00013-of-00014.safetensors
+3270697008 ./text_encoder/model-00014-of-00014.safetensors
+5436941096 ./transformer_diffusers/diffusion_pytorch_model-00001-of-00012.safetensors
+5841279952 ./transformer_diffusers/diffusion_pytorch_model-00002-of-00012.safetensors
+5472841128 ./transformer_diffusers/diffusion_pytorch_model-00003-of-00012.safetensors
+5472883512 ./transformer_diffusers/diffusion_pytorch_model-00004-of-00012.safetensors
+5839161384 ./transformer_diffusers/diffusion_pytorch_model-00005-of-00012.safetensors
+5472862856 ./transformer_diffusers/diffusion_pytorch_model-00006-of-00012.safetensors
+5472861800 ./transformer_diffusers/diffusion_pytorch_model-00007-of-00012.safetensors
+5839161384 ./transformer_diffusers/diffusion_pytorch_model-00008-of-00012.safetensors
+5472862856 ./transformer_diffusers/diffusion_pytorch_model-00009-of-00012.safetensors
+5472861800 ./transformer_diffusers/diffusion_pytorch_model-00010-of-00012.safetensors
+5839161384 ./transformer_diffusers/diffusion_pytorch_model-00011-of-00012.safetensors
+4656551424 ./transformer_diffusers/diffusion_pytorch_model-00012-of-00012.safetensors
+5441123104 ./transformer/model-00001-of-00012.safetensors
+5839159856 ./transformer/model-00002-of-00012.safetensors
+5472861152 ./transformer/model-00003-of-00012.safetensors
+5472860360 ./transformer/model-00004-of-00012.safetensors
+5839159904 ./transformer/model-00005-of-00012.safetensors
+5472861168 ./transformer/model-00006-of-00012.safetensors
+5472860360 ./transformer/model-00007-of-00012.safetensors
+5839159904 ./transformer/model-00008-of-00012.safetensors
+5472861168 ./transformer/model-00009-of-00012.safetensors
+5472860360 ./transformer/model-00010-of-00012.safetensors
+5839159904 ./transformer/model-00011-of-00012.safetensors
+4644160496 ./transformer/model-00012-of-00012.safetensors
+2336973400 ./vae_diffusers/diffusion_pytorch_model.safetensors
+2336964672 ./vae/diffusion_pytorch_model.safetensors

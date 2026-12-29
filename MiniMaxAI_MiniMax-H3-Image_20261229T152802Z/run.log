@@ -1,0 +1,48 @@
+[agentic] 34 trajectories, 102 steps from built-in sample 'photo_edit', categories: photo_edit
+[agentic] 34 trajectories, 102 steps (a trajectory is delivered only if every step passes)
+[agentic] splitting the report by: product
+[agentic]   not edit: 0 values across 0 whole trajectories, so delivery cannot be split by it
+[agentic]   not task: names the trajectory rather than grouping it
+[agentic] 10/34 trajectories, 30 images passed
+[agentic] 20/34 trajectories, 60 images passed
+[agentic] 30/34 trajectories, 90 images passed
+[agentic] 34/34 trajectories, 102 images passed
+──────────────────────────────────────────────────────────────
+  MiniMaxAI/MiniMax-H3-Image  ·  6 steps  ·  concurrency 4
+──────────────────────────────────────────────────────────────
+  AGENT TASKS   100.0% delivered   [90%–100%]   34 trajectories
+                median 3 images each, longest 3
+
+  trajectories delivered by product
+      beach_ball            100%   of 6
+      bottle                100%   of 5
+      gift_box              100%   of 6
+      mug                   100%   of 6
+      potted_plant          100%   of 5
+      vase                  100%   of 6
+
+  images        100.0% accepted
+  latency       p50 8.23s   p90 14.38s   p99 16.07s   (incl. queueing, concurrency 4)
+  throughput    24.48 images/min
+  preserved     median 0.98  p10 0.95  (photo_edit, measured, not gated)
+  cost          $0.00272 per accepted image
+  coverage      102/102 of the dataset (100%)
+
+  images by edit
+      add_object          100% accepted
+      background          100% accepted
+      relight             100% accepted
+
+  images by product
+      beach_ball          100% accepted
+      bottle              100% accepted
+      gift_box            100% accepted
+      mug                 100% accepted
+      potted_plant        100% accepted
+      vase                100% accepted
+
+  note          structural checks only: they say an image is usable of its
+                kind, not that it is the image the request described
+
+  outputs/agentic_bench/MiniMaxAI_MiniMax-H3-Image_20261229T152802Z
+──────────────────────────────────────────────────────────────
