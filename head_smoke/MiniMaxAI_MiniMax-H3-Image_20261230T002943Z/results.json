@@ -4,8 +4,7 @@
       "id": "coloring_book-00-p1",
       "subtype": "coloring_page",
       "ok": true,
-      "latency_s": 13.94639395806007,
-      "checks_passed": true,
+      "latency_s": 9.274529499933124,
       "passed": true,
       "score": {
         "colored_fraction": 0.0,
@@ -38,8 +37,7 @@
       "id": "coloring_book-00-p2",
       "subtype": "coloring_page",
       "ok": true,
-      "latency_s": 4.133228832972236,
-      "checks_passed": true,
+      "latency_s": 4.001583290984854,
       "passed": true,
       "score": {
         "colored_fraction": 0.0,
@@ -72,8 +70,7 @@
       "id": "coloring_book-00-p3",
       "subtype": "coloring_page",
       "ok": true,
-      "latency_s": 9.5921826249687,
-      "checks_passed": true,
+      "latency_s": 6.063278540968895,
       "passed": true,
       "score": {
         "colored_fraction": 0.0,
@@ -106,8 +103,7 @@
       "id": "coloring_book-00-p4",
       "subtype": "coloring_page",
       "ok": true,
-      "latency_s": 5.0464272919343784,
-      "checks_passed": true,
+      "latency_s": 5.421973792021163,
       "passed": true,
       "score": {
         "colored_fraction": 0.0,
