@@ -1,0 +1,68 @@
+{
+  "steps": [
+    {
+      "id": "coloring_book-00-p1",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a snowman in a winter village. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-00-p2",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a Halloween pumpkin patch. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-00-p3",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): an Easter basket with eggs. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-00-p4",
+      "subtype": "coloring_page",
+      "prompt": "Black and white coloring book page for toddlers (ages 2-4): a decorated Christmas tree with presents. Very thick, bold outlines, large simple shapes, minimal detail, no small parts. Pure black line art on a plain white background, every shape fully closed so it can be colored in. No color, no gray tones, no shading, no hatching, no solid black areas, no text, no border, no watermark. Centered composition that fills the page with a small white margin. Format: US Letter portrait (8.5x11 in), print-ready.",
+      "width": 896,
+      "height": 1152,
+      "target_aspect": 0.7727272727272727,
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    }
+  ]
+}

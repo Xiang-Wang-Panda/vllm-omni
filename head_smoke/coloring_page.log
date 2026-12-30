@@ -1,0 +1,25 @@
+[agentic] 1 trajectories, 4 steps from built-in sample 'coloring_page', categories: coloring_page
+[agentic] 1 trajectories, 4 steps (a trajectory is delivered only if every step passes)
+[agentic] splitting the report by: nothing (no usable labels)
+[agentic]   not complexity: every step left is 'simple', so there is nothing to compare
+[agentic]   not format: every step left is 'us_letter_portrait', so there is nothing to compare
+[agentic]   not subject: every step left is 'holidays', so there is nothing to compare
+[agentic]   not task: names the trajectory rather than grouping it
+[agentic] 1/1 trajectories, 4 images passed
+──────────────────────────────────────────────────────────────
+  MiniMaxAI/MiniMax-H3-Image  ·  6 steps  ·  concurrency 4
+──────────────────────────────────────────────────────────────
+  AGENT TASKS   100.0% delivered   [21%–100%]   1 trajectories
+                median 4 images each, longest 4
+
+  images        100.0% accepted
+  latency       p50 7.32s   p90 12.64s   p99 13.82s   (incl. queueing, concurrency 4)
+  throughput    6.89 images/min
+  cost          $0.00967 per accepted image
+  coverage      4/4 of the dataset (100%)
+
+  note          structural checks only: they say an image is usable of its
+                kind, not that it is the image the request described
+
+  /private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T001127Z
+──────────────────────────────────────────────────────────────

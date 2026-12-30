@@ -1,0 +1,84 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3-Image",
+  "timestamp": "2026-12-30T00:12:40.518364+00:00",
+  "instance_seed": 0,
+  "num_inference_steps": 6,
+  "guidance_scale": null,
+  "image_seed": 42,
+  "gen_param": {},
+  "concurrency": 4,
+  "datasets": [
+    "photo_edit"
+  ],
+  "budget": null,
+  "num_gpus": 2,
+  "gpu_hour_price": 2.0,
+  "benchmark_revision": "3329acf4a0eba8cfda269644dac87f501377d773",
+  "subtypes": {
+    "photo_edit": {
+      "steps": 6,
+      "request_errors": 0,
+      "pass_rate": 1.0,
+      "checks_pass_rate": 1.0,
+      "prompt_sensitivity": {
+        "images": 6,
+        "distinct_images": 6,
+        "distinct_ratio": 1.0,
+        "largest_cluster_share": 0.1667,
+        "degenerate": false
+      },
+      "check_rates": {
+        "aspect_ratio": 1.0,
+        "edit_applied": 1.0
+      },
+      "blame": {},
+      "pass_rate_by": {
+        "edit": {
+          "add_object": 1.0,
+          "background": 1.0,
+          "relight": 1.0
+        },
+        "product": {
+          "gift_box": 1.0,
+          "mug": 1.0
+        }
+      },
+      "keep_similarity": {
+        "median": 0.98,
+        "p10": 0.94,
+        "n": 6
+      }
+    }
+  },
+  "agent_tasks": {
+    "tasks": 2,
+    "partial_tasks": 0,
+    "task_success_rate": 1.0,
+    "task_success_95ci": [
+      0.3424,
+      1.0
+    ],
+    "images_per_task": {
+      "median": 3,
+      "max": 3
+    },
+    "first_failing_step": {},
+    "success_by": {}
+  },
+  "pass_rate": 1.0,
+  "latency_s": {
+    "p50": 10.27,
+    "p90": 14.08,
+    "p99": 14.5,
+    "mean": 10.54
+  },
+  "wall_s": 37.3,
+  "goodput_images_per_hour": 579.4,
+  "images_per_minute": 9.66,
+  "dataset_coverage": {
+    "scored": 6,
+    "available": 6,
+    "fraction": 1.0
+  },
+  "cost_per_acceptable_image_usd": 0.0069
+}

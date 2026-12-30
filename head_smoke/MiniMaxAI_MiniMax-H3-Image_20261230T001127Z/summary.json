@@ -1,0 +1,73 @@
+{
+  "model": "MiniMaxAI/MiniMax-H3-Image",
+  "timestamp": "2026-12-30T00:12:02.816356+00:00",
+  "instance_seed": 0,
+  "num_inference_steps": 6,
+  "guidance_scale": null,
+  "image_seed": 42,
+  "gen_param": {},
+  "concurrency": 4,
+  "datasets": [
+    "coloring_page"
+  ],
+  "budget": null,
+  "num_gpus": 2,
+  "gpu_hour_price": 2.0,
+  "benchmark_revision": "3329acf4a0eba8cfda269644dac87f501377d773",
+  "subtypes": {
+    "coloring_page": {
+      "steps": 4,
+      "request_errors": 0,
+      "pass_rate": 1.0,
+      "checks_pass_rate": 1.0,
+      "prompt_sensitivity": {
+        "images": 4,
+        "distinct_images": 4,
+        "distinct_ratio": 1.0,
+        "largest_cluster_share": 0.25,
+        "degenerate": false
+      },
+      "check_rates": {
+        "aspect_ratio": 1.0,
+        "enough_regions": 1.0,
+        "ink_amount": 1.0,
+        "no_color": 1.0,
+        "no_shading": 1.0,
+        "no_solid_fill": 1.0
+      },
+      "blame": {},
+      "pass_rate_by": {}
+    }
+  },
+  "agent_tasks": {
+    "tasks": 1,
+    "partial_tasks": 0,
+    "task_success_rate": 1.0,
+    "task_success_95ci": [
+      0.2065,
+      1.0
+    ],
+    "images_per_task": {
+      "median": 4,
+      "max": 4
+    },
+    "first_failing_step": {},
+    "success_by": {}
+  },
+  "pass_rate": 1.0,
+  "latency_s": {
+    "p50": 7.32,
+    "p90": 12.64,
+    "p99": 13.82,
+    "mean": 8.18
+  },
+  "wall_s": 34.8,
+  "goodput_images_per_hour": 413.5,
+  "images_per_minute": 6.89,
+  "dataset_coverage": {
+    "scored": 4,
+    "available": 4,
+    "fraction": 1.0
+  },
+  "cost_per_acceptable_image_usd": 0.00967
+}

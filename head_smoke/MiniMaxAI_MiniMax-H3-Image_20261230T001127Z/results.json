@@ -1,0 +1,140 @@
+{
+  "results": [
+    {
+      "id": "coloring_book-00-p1",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 13.94639395806007,
+      "checks_passed": true,
+      "passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1429,
+        "fill_fraction": 0.0043,
+        "closed_regions": 11,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d6b3463afd13c4fc",
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 1,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-00-p2",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 4.133228832972236,
+      "checks_passed": true,
+      "passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1568,
+        "fill_fraction": 0.0,
+        "closed_regions": 70,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "f6bfffd2c748b0d8",
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 2,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-00-p3",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 9.5921826249687,
+      "checks_passed": true,
+      "passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1792,
+        "fill_fraction": 0.0,
+        "closed_regions": 11,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d2be2acbb431c246",
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 3,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    },
+    {
+      "id": "coloring_book-00-p4",
+      "subtype": "coloring_page",
+      "ok": true,
+      "latency_s": 5.0464272919343784,
+      "checks_passed": true,
+      "passed": true,
+      "score": {
+        "colored_fraction": 0.0,
+        "shading_fraction": 0.0,
+        "ink_fraction": 0.1554,
+        "fill_fraction": 0.0037,
+        "closed_regions": 39,
+        "aspect_error": 0.0065,
+        "checks": {
+          "no_color": true,
+          "no_shading": true,
+          "ink_amount": true,
+          "no_solid_fill": true,
+          "enough_regions": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "e5fd1bc442910832",
+      "meta": {
+        "task": "coloring_book-00",
+        "step": 4,
+        "task_steps": 4,
+        "subject": "holidays",
+        "format": "us_letter_portrait",
+        "complexity": "simple"
+      }
+    }
+  ]
+}

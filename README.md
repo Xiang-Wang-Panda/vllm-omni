@@ -21,6 +21,8 @@ The three final runs ran one after another on one node (15:24–15:55 UTC), so n
   recomputed from them with the PR head's scorers (round-three degradation is visible here).
 - `rescore_runs.py` and `rescore_output.txt`: re-scores every final-run image from `images/` with
   the PR head's scorers; all 305 verdicts and both preservation medians match the recorded ones.
+- `head_smoke/`: a short run at the PR head (`3329acf4a`, recorded in each `summary.json`) against the
+  MiniMax-H3-Image server on both endpoints (4 coloring pages, 2 edit tasks), with images and logs.
 - `compare_edit.html`: all 34 edit tasks of the final runs side by side with `preserved` and
   `change`. Open locally.
 - `region_check/`: every rejected coloring page at full resolution; `check_regions.py` re-scores

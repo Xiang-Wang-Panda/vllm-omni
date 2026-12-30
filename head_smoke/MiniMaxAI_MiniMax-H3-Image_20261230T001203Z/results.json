@@ -1,0 +1,218 @@
+{
+  "results": [
+    {
+      "id": "product_edit-00-e1",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 7.509061874938197,
+      "checks_passed": true,
+      "passed": true,
+      "score": {
+        "keep_similarity": 0.9773,
+        "overall_similarity": 0.3767,
+        "local_change": 0.6496,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "5bdb2d9783d958b3",
+      "meta": {
+        "task": "product_edit-00",
+        "step": 1,
+        "task_steps": 3,
+        "product": "mug",
+        "edit": "background",
+        "keep_box": [
+          0.37,
+          0.39,
+          0.67,
+          0.73
+        ],
+        "keep_mask": "~/.cache/vllm-omni/agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
+        "source_image": "~/.cache/vllm-omni/agentic_sources/mug-red-1024x1024-a09d9b4324.png"
+      }
+    },
+    {
+      "id": "product_edit-00-e2",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 11.739034999976866,
+      "checks_passed": true,
+      "passed": true,
+      "score": {
+        "keep_similarity": 0.9552,
+        "overall_similarity": 0.9856,
+        "local_change": 0.095,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "c9533ea947dd04a2",
+      "meta": {
+        "task": "product_edit-00",
+        "step": 2,
+        "task_steps": 3,
+        "product": "mug",
+        "edit": "add_object",
+        "keep_box": [
+          0.37,
+          0.39,
+          0.67,
+          0.73
+        ],
+        "keep_mask": "~/.cache/vllm-omni/agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
+        "source_from_step": 1,
+        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T001203Z/images/product_edit-00-e1.png"
+      }
+    },
+    {
+      "id": "product_edit-00-e3",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 7.009790042066015,
+      "checks_passed": true,
+      "passed": true,
+      "score": {
+        "keep_similarity": 0.9346,
+        "overall_similarity": 0.9541,
+        "local_change": 0.2411,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "740ee274f1692fa4",
+      "meta": {
+        "task": "product_edit-00",
+        "step": 3,
+        "task_steps": 3,
+        "product": "mug",
+        "edit": "relight",
+        "keep_box": [
+          0.37,
+          0.39,
+          0.67,
+          0.73
+        ],
+        "keep_mask": "~/.cache/vllm-omni/agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
+        "source_from_step": 2,
+        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T001203Z/images/product_edit-00-e2.png"
+      }
+    },
+    {
+      "id": "product_edit-01-e1",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 14.548389500007033,
+      "checks_passed": true,
+      "passed": true,
+      "score": {
+        "keep_similarity": 0.9954,
+        "overall_similarity": 0.4301,
+        "local_change": 0.5574,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "d03b32edc1fafb0d",
+      "meta": {
+        "task": "product_edit-01",
+        "step": 1,
+        "task_steps": 3,
+        "product": "gift_box",
+        "edit": "background",
+        "keep_box": [
+          0.33,
+          0.31,
+          0.67,
+          0.75
+        ],
+        "keep_mask": "~/.cache/vllm-omni/agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
+        "source_image": "~/.cache/vllm-omni/agentic_sources/gift_box-blue-1024x1024-bd4a2d8677.png"
+      }
+    },
+    {
+      "id": "product_edit-01-e2",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 13.613105583004653,
+      "checks_passed": true,
+      "passed": true,
+      "score": {
+        "keep_similarity": 0.9978,
+        "overall_similarity": 0.9567,
+        "local_change": 0.2819,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "e66935ee994c102c",
+      "meta": {
+        "task": "product_edit-01",
+        "step": 2,
+        "task_steps": 3,
+        "product": "gift_box",
+        "edit": "add_object",
+        "keep_box": [
+          0.33,
+          0.31,
+          0.67,
+          0.75
+        ],
+        "keep_mask": "~/.cache/vllm-omni/agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
+        "source_from_step": 1,
+        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T001203Z/images/product_edit-01-e1.png"
+      }
+    },
+    {
+      "id": "product_edit-01-e3",
+      "subtype": "photo_edit",
+      "ok": true,
+      "latency_s": 8.792032666970044,
+      "checks_passed": true,
+      "passed": true,
+      "score": {
+        "keep_similarity": 0.9916,
+        "overall_similarity": 0.9247,
+        "local_change": 0.286,
+        "aspect_error": 0.0,
+        "checks": {
+          "edit_applied": true,
+          "aspect_ratio": true
+        },
+        "passed": true
+      },
+      "digest": "c5e9fb7fc028533d",
+      "meta": {
+        "task": "product_edit-01",
+        "step": 3,
+        "task_steps": 3,
+        "product": "gift_box",
+        "edit": "relight",
+        "keep_box": [
+          0.33,
+          0.31,
+          0.67,
+          0.75
+        ],
+        "keep_mask": "~/.cache/vllm-omni/agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
+        "source_from_step": 2,
+        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T001203Z/images/product_edit-01-e2.png"
+      }
+    }
+  ]
+}
