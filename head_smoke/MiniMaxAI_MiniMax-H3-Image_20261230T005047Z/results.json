@@ -4,7 +4,7 @@
       "id": "product_edit-00-e1",
       "subtype": "photo_edit",
       "ok": true,
-      "latency_s": 5.035568458028138,
+      "latency_s": 10.06547037488781,
       "passed": true,
       "score": {
         "keep_similarity": 0.9773,
@@ -38,7 +38,7 @@
       "id": "product_edit-00-e2",
       "subtype": "photo_edit",
       "ok": true,
-      "latency_s": 13.621942458092235,
+      "latency_s": 6.3228953330544755,
       "passed": true,
       "score": {
         "keep_similarity": 0.9552,
@@ -66,14 +66,14 @@
         ],
         "keep_mask": "~/.cache/vllm-omni/agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
         "source_from_step": 1,
-        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T003011Z/images/product_edit-00-e1.png"
+        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T005047Z/images/product_edit-00-e1.png"
       }
     },
     {
       "id": "product_edit-00-e3",
       "subtype": "photo_edit",
       "ok": true,
-      "latency_s": 21.64490674994886,
+      "latency_s": 18.355396416969597,
       "passed": true,
       "score": {
         "keep_similarity": 0.9346,
@@ -101,14 +101,14 @@
         ],
         "keep_mask": "~/.cache/vllm-omni/agentic_sources/mug-red-1024x1024-mask-9d525bce84.png",
         "source_from_step": 2,
-        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T003011Z/images/product_edit-00-e2.png"
+        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T005047Z/images/product_edit-00-e2.png"
       }
     },
     {
       "id": "product_edit-01-e1",
       "subtype": "photo_edit",
       "ok": true,
-      "latency_s": 19.544065000023693,
+      "latency_s": 10.564714250038378,
       "passed": true,
       "score": {
         "keep_similarity": 0.9954,
@@ -142,7 +142,7 @@
       "id": "product_edit-01-e2",
       "subtype": "photo_edit",
       "ok": true,
-      "latency_s": 14.98579070798587,
+      "latency_s": 9.632905625039712,
       "passed": true,
       "score": {
         "keep_similarity": 0.9978,
@@ -170,14 +170,14 @@
         ],
         "keep_mask": "~/.cache/vllm-omni/agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
         "source_from_step": 1,
-        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T003011Z/images/product_edit-01-e1.png"
+        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T005047Z/images/product_edit-01-e1.png"
       }
     },
     {
       "id": "product_edit-01-e3",
       "subtype": "photo_edit",
       "ok": true,
-      "latency_s": 12.156940207933076,
+      "latency_s": 10.609256749972701,
       "passed": true,
       "score": {
         "keep_similarity": 0.9916,
@@ -205,7 +205,7 @@
         ],
         "keep_mask": "~/.cache/vllm-omni/agentic_sources/gift_box-blue-1024x1024-mask-9dfcf7566b.png",
         "source_from_step": 2,
-        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T003011Z/images/product_edit-01-e2.png"
+        "source_image": "/private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T005047Z/images/product_edit-01-e2.png"
       }
     }
   ]

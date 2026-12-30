@@ -2,7 +2,7 @@
 [agentic] 2 trajectories, 6 steps (a trajectory is delivered only if every step passes)
 [agentic] splitting the report by: nothing (no usable labels)
 [agentic]   not edit: it varies within a task, so delivery cannot be split by it
-[agentic]   not product: 2 trajectories are too few to split delivery by it
+[agentic]   not product: 2 of 2 trajectories carry it throughout, too few to split delivery by it
 [agentic]   not task: names the trajectory rather than grouping it
 [agentic] 2/2 trajectories, 6 images passed
 ──────────────────────────────────────────────────────────────
@@ -12,10 +12,10 @@
                 median 3 images each, longest 3
 
   images        100.0% accepted
-  latency       p50 14.3s   p90 20.59s   p99 21.54s   (incl. queueing, concurrency 4)
-  throughput    7.67 images/min
+  latency       p50 10.32s   p90 14.48s   p99 17.97s   (incl. queueing, concurrency 4)
+  throughput    10.27 images/min
   preserved     median 0.98  p10 0.94  (photo_edit, measured, not gated)
-  cost          $0.0087 per accepted image
+  cost          $0.00649 per accepted image
   coverage      6/6 of the dataset (100%)
 
   images by edit
@@ -30,5 +30,5 @@
   note          structural checks only: they say an image is usable of its
                 kind, not that it is the image the request described
 
-  /private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T003011Z
+  /private/tmp/claude-501/-Users-xiang-Project-vllm-omni/64842106-96e9-4f92-a322-a0fc1f5acf0f/scratchpad/artifacts/head_smoke/MiniMaxAI_MiniMax-H3-Image_20261230T005047Z
 ──────────────────────────────────────────────────────────────

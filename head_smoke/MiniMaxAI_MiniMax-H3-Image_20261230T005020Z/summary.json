@@ -1,6 +1,6 @@
 {
   "model": "MiniMaxAI/MiniMax-H3-Image",
-  "timestamp": "2026-12-30T00:30:10.637620+00:00",
+  "timestamp": "2026-12-30T00:50:46.911167+00:00",
   "instance_seed": 0,
   "num_inference_steps": 6,
   "guidance_scale": null,
@@ -13,7 +13,7 @@
   "budget": null,
   "num_gpus": 2,
   "gpu_hour_price": 2.0,
-  "benchmark_revision": "5e7087754e05dd64987fd68cf7d2550fa7c5d71f",
+  "benchmark_revision": "cd3c066f127f38fa31bc8cda752278e42bba5601",
   "subtypes": {
     "coloring_page": {
       "steps": 4,
@@ -56,18 +56,18 @@
   },
   "pass_rate": 1.0,
   "latency_s": {
-    "p50": 5.74,
-    "p90": 8.31,
-    "p99": 9.18,
-    "mean": 6.19
+    "p50": 5.7,
+    "p90": 7.2,
+    "p99": 7.77,
+    "mean": 6.0
   },
-  "wall_s": 26.9,
-  "goodput_images_per_hour": 534.4,
-  "images_per_minute": 8.91,
+  "wall_s": 26.2,
+  "goodput_images_per_hour": 549.4,
+  "images_per_minute": 9.16,
   "dataset_coverage": {
     "scored": 4,
     "available": 4,
     "fraction": 1.0
   },
-  "cost_per_acceptable_image_usd": 0.00748
+  "cost_per_acceptable_image_usd": 0.00728
 }
